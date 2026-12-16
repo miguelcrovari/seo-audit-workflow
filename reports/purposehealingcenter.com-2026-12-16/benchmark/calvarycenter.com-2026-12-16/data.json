@@ -1,0 +1,1005 @@
+{
+  "site": "https://calvarycenter.com/",
+  "run_at": "2026-12-16T18:24:51",
+  "user_agent": "seo-audit-workflow/0.1 (+https://github.com/miguelcrovari/seo-audit-workflow)",
+  "query": {
+    "query": "alcohol detox phoenix",
+    "service": "detox",
+    "city": "phoenix"
+  },
+  "homepage": {
+    "status": 200,
+    "challenge": false
+  },
+  "robots": {
+    "url": "https://calvarycenter.com/robots.txt",
+    "status": 200,
+    "sitemaps": [],
+    "agents": {
+      "GPTBot": {
+        "what": "OpenAI training crawler",
+        "named_in_robots": false,
+        "allowed_homepage": true,
+        "blocked_audited_urls": []
+      },
+      "OAI-SearchBot": {
+        "what": "ChatGPT search index",
+        "named_in_robots": false,
+        "allowed_homepage": true,
+        "blocked_audited_urls": []
+      },
+      "ChatGPT-User": {
+        "what": "ChatGPT fetching a page for a user",
+        "named_in_robots": false,
+        "allowed_homepage": true,
+        "blocked_audited_urls": []
+      },
+      "ClaudeBot": {
+        "what": "Anthropic crawler",
+        "named_in_robots": false,
+        "allowed_homepage": true,
+        "blocked_audited_urls": []
+      },
+      "Claude-SearchBot": {
+        "what": "Claude search index",
+        "named_in_robots": false,
+        "allowed_homepage": true,
+        "blocked_audited_urls": []
+      },
+      "Claude-User": {
+        "what": "Claude fetching a page for a user",
+        "named_in_robots": false,
+        "allowed_homepage": true,
+        "blocked_audited_urls": []
+      },
+      "PerplexityBot": {
+        "what": "Perplexity index",
+        "named_in_robots": false,
+        "allowed_homepage": true,
+        "blocked_audited_urls": []
+      },
+      "Perplexity-User": {
+        "what": "Perplexity fetching a page for a user",
+        "named_in_robots": false,
+        "allowed_homepage": true,
+        "blocked_audited_urls": []
+      },
+      "Google-Extended": {
+        "what": "Gemini / Google AI training control (not Search)",
+        "named_in_robots": false,
+        "allowed_homepage": true,
+        "blocked_audited_urls": []
+      },
+      "Googlebot": {
+        "what": "Google Search (also feeds AI Overviews / AI Mode)",
+        "named_in_robots": false,
+        "allowed_homepage": true,
+        "blocked_audited_urls": []
+      },
+      "Bingbot": {
+        "what": "Bing (also feeds Copilot)",
+        "named_in_robots": false,
+        "allowed_homepage": true,
+        "blocked_audited_urls": []
+      },
+      "Applebot-Extended": {
+        "what": "Apple AI training control",
+        "named_in_robots": false,
+        "allowed_homepage": true,
+        "blocked_audited_urls": []
+      },
+      "CCBot": {
+        "what": "Common Crawl (used to train many models)",
+        "named_in_robots": false,
+        "allowed_homepage": true,
+        "blocked_audited_urls": []
+      }
+    },
+    "raw": "User-agent: *\nAllow: /\nAllow: /wp-admin/admin-ajax.php\nDisallow: /wp-admin/\nDisallow: /xmlrpc.php\nDisallow: /?s="
+  },
+  "sitemap": {
+    "sitemaps_read": [
+      "https://calvarycenter.com/post-sitemap.xml",
+      "https://calvarycenter.com/sitemap.xml",
+      "https://calvarycenter.com/sitemap_index.xml",
+      "https://calvarycenter.com/wp-sitemap.xml"
+    ],
+    "errors": [],
+    "urls": {
+      "https://calvarycenter.com/blog/": "2026-11-09T23:25:25+00:00",
+      "https://calvarycenter.com/blog/are-edibles-addictive/": "2026-04-20T03:52:51+00:00",
+      "https://calvarycenter.com/blog/can-cocaine-cause-hair-loss/": "2026-04-20T03:52:52+00:00",
+      "https://calvarycenter.com/blog/what-is-the-difference-between-stimulants-and-depressants/": "2026-04-20T03:52:53+00:00",
+      "https://calvarycenter.com/blog/what-is-a-depressant/": "2026-04-20T03:52:53+00:00",
+      "https://calvarycenter.com/blog/what-is-2cb/": "2026-04-20T03:52:54+00:00",
+      "https://calvarycenter.com/blog/what-foods-have-alcohol-in-them/": "2026-04-20T03:52:54+00:00",
+      "https://calvarycenter.com/blog/what-are-the-most-common-relapse-triggers/": "2026-04-20T03:52:55+00:00",
+      "https://calvarycenter.com/blog/what-are-the-negative-side-effects-of-painkillers/": "2026-04-20T03:52:55+00:00",
+      "https://calvarycenter.com/blog/what-are-the-stages-of-drinking/": "2026-04-20T03:52:56+00:00",
+      "https://calvarycenter.com/blog/how-are-codependency-and-addiction-linked/": "2026-04-20T03:52:56+00:00",
+      "https://calvarycenter.com/blog/can-people-recovering-from-alcohol-addiction-eat-food-cooked-with-alcohol/": "2026-04-20T03:52:57+00:00",
+      "https://calvarycenter.com/blog/can-you-drink-if-you-have-a-concussion/": "2026-04-20T03:52:58+00:00",
+      "https://calvarycenter.com/blog/can-you-drink-with-post-concussion-syndrome/": "2026-04-20T03:52:58+00:00",
+      "https://calvarycenter.com/blog/signs-of-2cb-addiction/": "2026-04-20T03:52:59+00:00",
+      "https://calvarycenter.com/blog/what-is-2c-b/": "2026-04-20T03:52:59+00:00",
+      "https://calvarycenter.com/blog/why-does-the-weather-affect-addiction/": "2026-04-20T03:53:00+00:00",
+      "https://calvarycenter.com/blog/what-is-cocaine-jaw/": "2026-04-20T03:53:00+00:00",
+      "https://calvarycenter.com/blog/sad-and-addiction/": "2026-04-20T03:53:01+00:00",
+      "https://calvarycenter.com/blog/what-are-the-side-effects-of-ghb-and-alcohol/": "2026-04-20T03:53:01+00:00",
+      "https://calvarycenter.com/blog/why-do-alcoholics-relapse-when-things-are-good/": "2026-04-20T03:53:02+00:00",
+      "https://calvarycenter.com/blog/the-impact-of-addiction-on-family-members/": "2026-04-20T03:53:03+00:00",
+      "https://calvarycenter.com/blog/whats-the-difference-between-alcohol-poisoning-and-being-drunk/": "2026-04-20T03:53:03+00:00",
+      "https://calvarycenter.com/blog/overcoming-shame-and-guilt-in-faith-based-recovery/": "2026-04-20T03:53:04+00:00",
+      "https://calvarycenter.com/blog/navigating-spiritual-struggles-during-recovery/": "2026-04-20T03:53:04+00:00",
+      "https://calvarycenter.com/blog/integrating-prayer-and-meditation-into-addiction-recovery/": "2026-04-20T03:53:05+00:00",
+      "https://calvarycenter.com/blog/finding-hope-and-inspiration-in-faith-based-drug-recovery/": "2026-04-20T03:53:05+00:00",
+      "https://calvarycenter.com/blog/the-power-of-spirituality-in-addiction-recovery/": "2026-04-20T03:53:06+00:00",
+      "https://calvarycenter.com/blog/the-importance-of-a-strong-support-system-in-faith-based-recovery/": "2026-04-20T03:53:06+00:00",
+      "https://calvarycenter.com/blog/what-is-the-difference-between-opioids-and-opiates/": "2026-04-20T03:53:07+00:00",
+      "https://calvarycenter.com/blog/what-are-the-signs-of-alcohol-withdrawal/": "2026-04-20T03:53:07+00:00",
+      "https://calvarycenter.com/blog/what-is-polysubstance-abuse/": "2026-04-20T03:53:08+00:00",
+      "https://calvarycenter.com/blog/myths-about-alcoholism/": "2026-04-20T03:53:08+00:00",
+      "https://calvarycenter.com/blog/what-are-risk-factors-for-addiction/": "2026-04-20T03:53:09+00:00",
+      "https://calvarycenter.com/blog/how-are-sugar-and-alcoholism-related/": "2026-04-20T03:53:10+00:00",
+      "https://calvarycenter.com/blog/early-signs-of-drug-addiction/": "2026-04-20T03:53:10+00:00",
+      "https://calvarycenter.com/blog/what-is-wet-brain/": "2026-04-20T03:53:11+00:00",
+      "https://calvarycenter.com/blog/what-are-the-symptoms-of-wet-brain/": "2026-04-20T03:53:11+00:00",
+      "https://calvarycenter.com/blog/dangers-of-mommy-juice-culture/": "2026-04-20T03:53:12+00:00",
+      "https://calvarycenter.com/blog/can-you-work-while-in-substance-treatment/": "2026-04-20T03:53:12+00:00",
+      "https://calvarycenter.com/blog/can-your-heart-recover-from-drug-abuse/": "2026-04-20T03:53:13+00:00",
+      "https://calvarycenter.com/blog/can-a-recovering-alcoholic-drink-non-alcoholic-beer/": "2026-04-20T03:53:13+00:00",
+      "https://calvarycenter.com/blog/what-is-liquid-g/": "2026-04-20T03:53:14+00:00",
+      "https://calvarycenter.com/blog/does-drug-abuse-cause-heart-failure/": "2026-04-20T03:53:14+00:00",
+      "https://calvarycenter.com/blog/can-drug-abuse-cause-schizophrenia/": "2026-04-20T03:53:15+00:00",
+      "https://calvarycenter.com/blog/does-drug-abuse-cause-constipation/": "2026-04-20T03:53:15+00:00",
+      "https://calvarycenter.com/blog/what-is-brownout-drinking/": "2026-04-20T03:53:16+00:00",
+      "https://calvarycenter.com/blog/what-is-gas-station-heroin/": "2026-04-20T03:53:16+00:00",
+      "https://calvarycenter.com/blog/dangers-of-blackout-drinking/": "2026-04-20T03:53:17+00:00",
+      "https://calvarycenter.com/blog/community-and-recovery/": "2026-04-20T03:53:18+00:00",
+      "https://calvarycenter.com/blog/what-are-sober-stadiums/": "2026-04-20T03:53:18+00:00",
+      "https://calvarycenter.com/blog/defects-of-character/": "2026-04-20T03:53:19+00:00",
+      "https://calvarycenter.com/blog/moral-inventory-and-recovery/": "2026-04-20T03:53:19+00:00",
+      "https://calvarycenter.com/blog/what-is-tranq-dope/": "2026-04-20T03:53:21+00:00",
+      "https://calvarycenter.com/blog/important-questions-to-ask-a-phoenix-treatment-center/": "2026-04-20T03:53:40+00:00",
+      "https://calvarycenter.com/blog/should-you-worry-about-your-summer-drinking-habits/": "2026-04-20T03:53:40+00:00",
+      "https://calvarycenter.com/blog/how-to-heal-from-addiction/": "2026-04-20T03:53:42+00:00",
+      "https://calvarycenter.com/blog/how-community-benefits-addiction/": "2026-04-20T03:53:43+00:00",
+      "https://calvarycenter.com/blog/does-drinking-age-you/": "2026-06-29T16:36:36+00:00",
+      "https://calvarycenter.com/blog/why-is-weight-gain-in-recovery-common/": "2026-07-02T13:27:39+00:00",
+      "https://calvarycenter.com/blog/why-does-my-arm-hurt-after-drinking/": "2026-07-02T13:28:23+00:00",
+      "https://calvarycenter.com/blog/understanding-the-new-kratom-ban-what-you-need-to-know/": "2026-09-03T17:28:21+00:00",
+      "https://calvarycenter.com/blog/fentanyl-in-arizona-what-phoenix-families-should-know/": "2026-10-06T19:49:04+00:00",
+      "https://calvarycenter.com/blog/methamphetamine-addiction-in-phoenix-signs-risks-and-when-to-seek-treatment/": "2026-11-09T23:25:25+00:00"
+    }
+  },
+  "templated_families": [],
+  "menu_service_pages": [
+    {
+      "url": "https://calvarycenter.com/locations/",
+      "label": "Locations",
+      "matches_search": false
+    },
+    {
+      "url": "https://calvarycenter.com/locations/calvary-healing-center-main-campus/",
+      "label": "Calvary Healing Center Main Campus",
+      "matches_search": false
+    },
+    {
+      "url": "https://calvarycenter.com/locations/calvary-healing-center-west-valley/",
+      "label": "Calvary Healing Center \u2013 West Valley",
+      "matches_search": false
+    },
+    {
+      "url": "https://calvarycenter.com/locations/calvary-healing-center-metro-outpatient/",
+      "label": "Calvary Healing Center \u2013 Metro Outpatient",
+      "matches_search": false
+    },
+    {
+      "url": "https://calvarycenter.com/programs-and-services/",
+      "label": "Addiction Treatment",
+      "matches_search": false
+    },
+    {
+      "url": "https://calvarycenter.com/addiction-treatment-programs/",
+      "label": "Addiction Therapies",
+      "matches_search": false
+    },
+    {
+      "url": "https://calvarycenter.com/addiction-treatment-programs/cbt-therapy/",
+      "label": "CBT Treatment",
+      "matches_search": false
+    },
+    {
+      "url": "https://calvarycenter.com/addiction-treatment-programs/dialectical-behavior-therapy/",
+      "label": "Dialectical Behavior Therapy",
+      "matches_search": false
+    },
+    {
+      "url": "https://calvarycenter.com/addiction-treatment-programs/mat-therapy/",
+      "label": "MAT Therapy",
+      "matches_search": false
+    },
+    {
+      "url": "https://calvarycenter.com/addiction-treatment-programs/group-therapy-for-addiction/",
+      "label": "Group Therapy",
+      "matches_search": false
+    },
+    {
+      "url": "https://calvarycenter.com/substance-treatment/",
+      "label": "Substance Treatment",
+      "matches_search": false
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://calvarycenter.com/programs-and-services/detox-program/",
+      "final_url": "https://calvarycenter.com/programs-and-services/detox-program/",
+      "status": 200,
+      "redirects": [],
+      "elapsed_ms": 148,
+      "error": null,
+      "title": "Drug & Alcohol Treatment in Phoenix, AZ | Calvary Healing Center",
+      "title_len": 64,
+      "meta_description": "Find support and recovery from drug and alcohol addiction at Calvary Healing Center in Phoenix, AZ. We offer a range of programs to help individuals achieve lasting sobriety. Call now for a confidential consultation.",
+      "h1": [
+        "Drug and Alcohol Detox"
+      ],
+      "h2": [
+        "Start Your Recovery Journey Today",
+        "Understanding Drug and Alcohol Detox",
+        "What to Expect During Drug and Alcohol Detox",
+        "Mental Health and Family Support During Detox",
+        "Reach Out to Calvary Healing Center Today",
+        "Recovery Begins Here",
+        "Recovery Begins Here"
+      ],
+      "canonical": "https://calvarycenter.com/programs-and-services/detox-program/",
+      "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "x_robots_tag": null,
+      "lang": "en-US",
+      "noindex": false,
+      "canonical_points_elsewhere": false,
+      "hidden_text_blocks": [],
+      "seo_automation_markers": [],
+      "word_count_main": 762,
+      "main_text_sample": "Skip to content Menu Close Drug and Alcohol Detox Home Programs & Services Drug and Alcohol Detox Start Your Recovery Journey Today The decision to seek treatment is a big step, but you don\u2019t have to do it alone. We're here to help 833.283.5100 Verify Your Insurance Today Tackling a substance use disorder can be a scary process, but it\u2019s not one you have to face alone. The staff at Calvary Healing Center is here to help you walk the road to recovery with support and guidance. For many, safely and effectively detoxing the body from harmful substances is the first step in one\u2019s journey to recove",
+      "focus": {
+        "service": {
+          "term": "detox",
+          "in_title": false,
+          "in_h1": true,
+          "in_url": true,
+          "in_first_100_words": true,
+          "count_main": 16,
+          "per_100_words": 2.1
+        },
+        "city": {
+          "term": "phoenix",
+          "in_title": true,
+          "in_h1": false,
+          "in_url": false,
+          "in_first_100_words": false,
+          "count_main": 2,
+          "per_100_words": 0.26
+        },
+        "phrase_service_city_count": 2,
+        "near_me_count": 0
+      },
+      "duplicate_blocks": [],
+      "facts": {
+        "public_insurance": {
+          "in_text": [],
+          "in_menu_or_footer_only": [],
+          "in_image_alt_only": []
+        },
+        "private_insurance": {
+          "in_text": [],
+          "in_menu_or_footer_only": [],
+          "in_image_alt_only": []
+        },
+        "accreditation": {
+          "in_text": [],
+          "in_menu_or_footer_only": [],
+          "in_image_alt_only": []
+        },
+        "state_license": {
+          "in_text": [],
+          "in_menu_or_footer_only": [],
+          "in_image_alt_only": []
+        },
+        "levels_of_care": {
+          "in_text": [
+            "detox",
+            "detoxification",
+            "inpatient",
+            "intensive outpatient",
+            "outpatient"
+          ],
+          "in_menu_or_footer_only": [
+            "MAT"
+          ],
+          "in_image_alt_only": []
+        },
+        "admissions": {
+          "in_text": [],
+          "in_menu_or_footer_only": [],
+          "in_image_alt_only": []
+        }
+      },
+      "license_numbers": [],
+      "state_zip_mentions": [
+        "AZ 85014"
+      ],
+      "tel_links": 7,
+      "tel_numbers": [
+        "8332835100",
+        "8884925113"
+      ],
+      "phone_numbers_in_text": [
+        "8332835100",
+        "8884925113"
+      ],
+      "forms": [
+        {
+          "fields": 1,
+          "required": 0,
+          "sensitive_required": [],
+          "field_list": [
+            {
+              "field": "s Search ...",
+              "type": "search",
+              "required": false
+            }
+          ]
+        },
+        {
+          "fields": 1,
+          "required": 0,
+          "sensitive_required": [],
+          "field_list": [
+            {
+              "field": "s Search ...",
+              "type": "search",
+              "required": false
+            }
+          ]
+        },
+        {
+          "fields": 4,
+          "required": 0,
+          "sensitive_required": [],
+          "field_list": [
+            {
+              "field": "input_1.3 First Name First",
+              "type": "text",
+              "required": false
+            },
+            {
+              "field": "input_1.6 Last Name Last",
+              "type": "text",
+              "required": false
+            },
+            {
+              "field": "input_3 Phone # Phone",
+              "type": "tel",
+              "required": false
+            },
+            {
+              "field": "input_4 Email Email",
+              "type": "email",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "iframes": [
+        "https://www.googletagmanager.com/ns.html?id=GTM-KPH9CN9",
+        "https://maps.google.com/maps?q=Calvary%20Healing%20Center%20720%20E.%20Montebello%20Ave.%20Phoenix%2C%20AZ%2085014&t=m&z=10&output=embed&iwloc=near"
+      ],
+      "schema_types": [],
+      "schema_parse_errors": 0,
+      "schema_has": {
+        "address": false,
+        "telephone": false,
+        "geo": false,
+        "aggregateRating": false,
+        "medicalSpecialty": false,
+        "availableService": false,
+        "openingHours": false,
+        "openingHoursSpecification": false
+      },
+      "internal_links": [
+        "https://calvarycenter.com/",
+        "https://calvarycenter.com/about-us/",
+        "https://calvarycenter.com/about-us/licensing-accreditation/",
+        "https://calvarycenter.com/about-us/our-staff/",
+        "https://calvarycenter.com/about-us/philosophy-mission/",
+        "https://calvarycenter.com/about-us/photo-gallery/",
+        "https://calvarycenter.com/addiction-treatment-programs/",
+        "https://calvarycenter.com/addiction-treatment-programs/cbt-therapy/",
+        "https://calvarycenter.com/addiction-treatment-programs/dialectical-behavior-therapy/",
+        "https://calvarycenter.com/addiction-treatment-programs/group-therapy-for-addiction/",
+        "https://calvarycenter.com/addiction-treatment-programs/mat-therapy/",
+        "https://calvarycenter.com/admissions/",
+        "https://calvarycenter.com/admissions/insurance-information/",
+        "https://calvarycenter.com/blog/",
+        "https://calvarycenter.com/contact-us/",
+        "https://calvarycenter.com/locations/",
+        "https://calvarycenter.com/locations/calvary-healing-center-main-campus/",
+        "https://calvarycenter.com/locations/calvary-healing-center-metro-outpatient/",
+        "https://calvarycenter.com/locations/calvary-healing-center-west-valley/",
+        "https://calvarycenter.com/newsroom/",
+        "https://calvarycenter.com/no-surprises-act/",
+        "https://calvarycenter.com/nondiscrimination-notice/",
+        "https://calvarycenter.com/programs-and-services/",
+        "https://calvarycenter.com/programs-and-services/detox-program/",
+        "https://calvarycenter.com/programs-and-services/dual-diagnosis/",
+        "https://calvarycenter.com/programs-and-services/faith-based-programming/",
+        "https://calvarycenter.com/programs-and-services/family-program/",
+        "https://calvarycenter.com/programs-and-services/inpatient-treatment/",
+        "https://calvarycenter.com/programs-and-services/iop-program/",
+        "https://calvarycenter.com/programs-and-services/outpatient-programs/",
+        "https://calvarycenter.com/programs-and-services/telehealth/",
+        "https://calvarycenter.com/sitemap/",
+        "https://calvarycenter.com/standard-services/",
+        "https://calvarycenter.com/substance-treatment/",
+        "https://calvarycenter.com/substance-treatment/alcohol-treatment/",
+        "https://calvarycenter.com/substance-treatment/benzo-treatment/",
+        "https://calvarycenter.com/substance-treatment/fentanyl-treatment/",
+        "https://calvarycenter.com/substance-treatment/heroin-treatment/",
+        "https://calvarycenter.com/substance-treatment/meth-treatment/",
+        "https://calvarycenter.com/verify-your-benefits/"
+      ],
+      "images": 6,
+      "images_missing_alt": 4
+    },
+    {
+      "url": "https://calvarycenter.com/",
+      "final_url": "https://calvarycenter.com/",
+      "status": 200,
+      "redirects": [],
+      "elapsed_ms": 603,
+      "error": null,
+      "title": "Calvary Healing Center | Drug & Alcohol Rehab | Phoenix, AZ",
+      "title_len": 59,
+      "meta_description": "Drug and alcohol rehab begins at Calvary Healing Center in Phoenix, AZ. We support dual diagnosis and addiction treatments.",
+      "h1": [
+        "Calvary Healing Center"
+      ],
+      "h2": [
+        "Recovery Begins Here",
+        "About Calvary Healing Center",
+        "Addiction Treatment Programs",
+        "Successes and Stories",
+        "Insurance",
+        "Substance Treatment",
+        "Healing and Growth",
+        "Individualized Care",
+        "Empathy: Supporting Healing and Trust",
+        "Recovery Begins Here"
+      ],
+      "canonical": "https://calvarycenter.com/",
+      "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "x_robots_tag": null,
+      "lang": "en-US",
+      "noindex": false,
+      "canonical_points_elsewhere": false,
+      "hidden_text_blocks": [],
+      "seo_automation_markers": [],
+      "word_count_main": 996,
+      "main_text_sample": "Skip to content Menu Close Calvary Healing Center Recovery Begins Here Begin your journey to physical and spiritual healing from Substance Use Disorder. Call 888.492.5113 Contact Us Today who we are About Calvary Healing Center We\u2019ve been a staple of the substance use disorder treatment community for nearly 60 years. Every treatment option we offer is built on a single, time-tested premise: for treatment to be effective, it has to address the body, mind, and spirit. Here, you\u2019ll find a supportive and comfortable environment to recover from Substance Use Disorder. With the help of our dedicated",
+      "focus": {
+        "service": {
+          "term": "detox",
+          "in_title": false,
+          "in_h1": false,
+          "in_url": false,
+          "in_first_100_words": false,
+          "count_main": 5,
+          "per_100_words": 0.5
+        },
+        "city": {
+          "term": "phoenix",
+          "in_title": true,
+          "in_h1": false,
+          "in_url": false,
+          "in_first_100_words": false,
+          "count_main": 0,
+          "per_100_words": 0.0
+        },
+        "phrase_service_city_count": 0,
+        "near_me_count": 0
+      },
+      "duplicate_blocks": [],
+      "facts": {
+        "public_insurance": {
+          "in_text": [],
+          "in_menu_or_footer_only": [],
+          "in_image_alt_only": []
+        },
+        "private_insurance": {
+          "in_text": [],
+          "in_menu_or_footer_only": [],
+          "in_image_alt_only": []
+        },
+        "accreditation": {
+          "in_text": [],
+          "in_menu_or_footer_only": [],
+          "in_image_alt_only": []
+        },
+        "state_license": {
+          "in_text": [],
+          "in_menu_or_footer_only": [],
+          "in_image_alt_only": []
+        },
+        "levels_of_care": {
+          "in_text": [
+            "detox",
+            "detoxification",
+            "inpatient",
+            "medication-assisted",
+            "outpatient"
+          ],
+          "in_menu_or_footer_only": [
+            "MAT",
+            "intensive outpatient"
+          ],
+          "in_image_alt_only": []
+        },
+        "admissions": {
+          "in_text": [],
+          "in_menu_or_footer_only": [],
+          "in_image_alt_only": []
+        }
+      },
+      "license_numbers": [],
+      "state_zip_mentions": [
+        "AZ 85014"
+      ],
+      "tel_links": 4,
+      "tel_numbers": [
+        "8884925113"
+      ],
+      "phone_numbers_in_text": [
+        "8884925113"
+      ],
+      "forms": [
+        {
+          "fields": 1,
+          "required": 0,
+          "sensitive_required": [],
+          "field_list": [
+            {
+              "field": "s Search ...",
+              "type": "search",
+              "required": false
+            }
+          ]
+        },
+        {
+          "fields": 1,
+          "required": 0,
+          "sensitive_required": [],
+          "field_list": [
+            {
+              "field": "s Search ...",
+              "type": "search",
+              "required": false
+            }
+          ]
+        },
+        {
+          "fields": 4,
+          "required": 0,
+          "sensitive_required": [],
+          "field_list": [
+            {
+              "field": "input_1.3 First Name First",
+              "type": "text",
+              "required": false
+            },
+            {
+              "field": "input_1.6 Last Name Last",
+              "type": "text",
+              "required": false
+            },
+            {
+              "field": "input_3 Phone # Phone",
+              "type": "tel",
+              "required": false
+            },
+            {
+              "field": "input_4 Email Email",
+              "type": "email",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "iframes": [
+        "https://www.googletagmanager.com/ns.html?id=GTM-KPH9CN9",
+        "https://maps.google.com/maps?q=Calvary%20Healing%20Center%20720%20E.%20Montebello%20Ave.%20Phoenix%2C%20AZ%2085014&t=m&z=10&output=embed&iwloc=near"
+      ],
+      "schema_types": [
+        "ImageObject",
+        "InteractionCounter",
+        "ItemList",
+        "Organization",
+        "Person",
+        "VideoObject",
+        "WatchAction"
+      ],
+      "schema_parse_errors": 0,
+      "schema_has": {
+        "address": false,
+        "telephone": false,
+        "geo": false,
+        "aggregateRating": false,
+        "medicalSpecialty": false,
+        "availableService": false,
+        "openingHours": false,
+        "openingHoursSpecification": false
+      },
+      "internal_links": [
+        "https://calvarycenter.com/",
+        "https://calvarycenter.com/about-us/",
+        "https://calvarycenter.com/about-us/licensing-accreditation/",
+        "https://calvarycenter.com/about-us/our-staff/",
+        "https://calvarycenter.com/about-us/philosophy-mission/",
+        "https://calvarycenter.com/about-us/photo-gallery/",
+        "https://calvarycenter.com/addiction-treatment-programs/",
+        "https://calvarycenter.com/addiction-treatment-programs/cbt-therapy/",
+        "https://calvarycenter.com/addiction-treatment-programs/dialectical-behavior-therapy/",
+        "https://calvarycenter.com/addiction-treatment-programs/group-therapy-for-addiction/",
+        "https://calvarycenter.com/addiction-treatment-programs/mat-therapy/",
+        "https://calvarycenter.com/admissions/",
+        "https://calvarycenter.com/admissions/insurance-information/",
+        "https://calvarycenter.com/blog/",
+        "https://calvarycenter.com/contact-us/",
+        "https://calvarycenter.com/locations/",
+        "https://calvarycenter.com/locations/calvary-healing-center-main-campus/",
+        "https://calvarycenter.com/locations/calvary-healing-center-metro-outpatient/",
+        "https://calvarycenter.com/locations/calvary-healing-center-west-valley/",
+        "https://calvarycenter.com/newsroom/",
+        "https://calvarycenter.com/no-surprises-act/",
+        "https://calvarycenter.com/nondiscrimination-notice/",
+        "https://calvarycenter.com/programs-and-services/",
+        "https://calvarycenter.com/programs-and-services/detox-program/",
+        "https://calvarycenter.com/programs-and-services/dual-diagnosis/",
+        "https://calvarycenter.com/programs-and-services/faith-based-programming/",
+        "https://calvarycenter.com/programs-and-services/family-program/",
+        "https://calvarycenter.com/programs-and-services/inpatient-treatment/",
+        "https://calvarycenter.com/programs-and-services/iop-program/",
+        "https://calvarycenter.com/programs-and-services/outpatient-programs/",
+        "https://calvarycenter.com/programs-and-services/residential-treatment/",
+        "https://calvarycenter.com/programs-and-services/telehealth/",
+        "https://calvarycenter.com/sitemap/",
+        "https://calvarycenter.com/standard-services/",
+        "https://calvarycenter.com/substance-treatment/",
+        "https://calvarycenter.com/substance-treatment/alcohol-treatment/",
+        "https://calvarycenter.com/substance-treatment/benzo-treatment/",
+        "https://calvarycenter.com/substance-treatment/fentanyl-treatment/",
+        "https://calvarycenter.com/substance-treatment/heroin-treatment/",
+        "https://calvarycenter.com/substance-treatment/meth-treatment/",
+        "https://calvarycenter.com/verify-your-benefits/"
+      ],
+      "images": 34,
+      "images_missing_alt": 32
+    },
+    {
+      "url": "https://calvarycenter.com/blog/important-questions-to-ask-a-phoenix-treatment-center/",
+      "final_url": "https://calvarycenter.com/blog/important-questions-to-ask-a-phoenix-treatment-center/",
+      "status": 200,
+      "redirects": [],
+      "elapsed_ms": 89,
+      "error": null,
+      "title": "Important Questions to Ask a Phoenix Treatment Center | Calvary",
+      "title_len": 63,
+      "meta_description": "There are several important questions that you should ask when looking for a treatment center in Phoenix, AZ.",
+      "h1": [
+        "Important Questions to Ask a Phoenix Treatment Center"
+      ],
+      "h2": [
+        "Start Your Recovery Journey Today",
+        "How does the program define success?",
+        "What substances are used to treat withdrawal symptoms?",
+        "Does the program include a nutritional component?",
+        "Does the program teach sufficient life skills?",
+        "Are aftercare services provided?",
+        "Contact Calvary Healing Center",
+        "Post navigation",
+        "Recovery Begins Here",
+        "Recovery Begins Here"
+      ],
+      "canonical": "https://calvarycenter.com/blog/important-questions-to-ask-a-phoenix-treatment-center/",
+      "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "x_robots_tag": null,
+      "lang": "en-US",
+      "noindex": false,
+      "canonical_points_elsewhere": false,
+      "hidden_text_blocks": [],
+      "seo_automation_markers": [],
+      "word_count_main": 615,
+      "main_text_sample": "Skip to content Menu Close Important Questions to Ask a Phoenix Treatment Center Home Blog Important Questions to Ask a Phoenix Treatment Center Start Your Recovery Journey Today The decision to seek treatment is a big step, but you don\u2019t have to do it alone. We're here to help 833.283.5100 Verify Your Insurance Today Andrea Patton July 7, 2022 Uncategorized Individuals and families looking for drug treatment centers in Phoenix, Arizona, don\u2019t have time to waste. With so many choices available, it can be difficult to sort through all the options. To help narrow down your search, we recommend s",
+      "focus": {
+        "service": {
+          "term": "detox",
+          "in_title": false,
+          "in_h1": false,
+          "in_url": false,
+          "in_first_100_words": false,
+          "count_main": 1,
+          "per_100_words": 0.16
+        },
+        "city": {
+          "term": "phoenix",
+          "in_title": true,
+          "in_h1": true,
+          "in_url": true,
+          "in_first_100_words": true,
+          "count_main": 6,
+          "per_100_words": 0.98
+        },
+        "phrase_service_city_count": 0,
+        "near_me_count": 0
+      },
+      "duplicate_blocks": [],
+      "facts": {
+        "public_insurance": {
+          "in_text": [],
+          "in_menu_or_footer_only": [],
+          "in_image_alt_only": []
+        },
+        "private_insurance": {
+          "in_text": [],
+          "in_menu_or_footer_only": [],
+          "in_image_alt_only": []
+        },
+        "accreditation": {
+          "in_text": [],
+          "in_menu_or_footer_only": [],
+          "in_image_alt_only": []
+        },
+        "state_license": {
+          "in_text": [],
+          "in_menu_or_footer_only": [],
+          "in_image_alt_only": []
+        },
+        "levels_of_care": {
+          "in_text": [
+            "detox",
+            "inpatient",
+            "intensive outpatient",
+            "outpatient"
+          ],
+          "in_menu_or_footer_only": [
+            "MAT"
+          ],
+          "in_image_alt_only": []
+        },
+        "admissions": {
+          "in_text": [],
+          "in_menu_or_footer_only": [],
+          "in_image_alt_only": []
+        }
+      },
+      "license_numbers": [],
+      "state_zip_mentions": [
+        "AZ 85014"
+      ],
+      "tel_links": 6,
+      "tel_numbers": [
+        "6027554466",
+        "8332835100",
+        "8884925113"
+      ],
+      "phone_numbers_in_text": [
+        "8332835100",
+        "8884925113"
+      ],
+      "forms": [
+        {
+          "fields": 1,
+          "required": 0,
+          "sensitive_required": [],
+          "field_list": [
+            {
+              "field": "s Search ...",
+              "type": "search",
+              "required": false
+            }
+          ]
+        },
+        {
+          "fields": 1,
+          "required": 0,
+          "sensitive_required": [],
+          "field_list": [
+            {
+              "field": "s Search ...",
+              "type": "search",
+              "required": false
+            }
+          ]
+        },
+        {
+          "fields": 4,
+          "required": 0,
+          "sensitive_required": [],
+          "field_list": [
+            {
+              "field": "input_1.3 First Name First",
+              "type": "text",
+              "required": false
+            },
+            {
+              "field": "input_1.6 Last Name Last",
+              "type": "text",
+              "required": false
+            },
+            {
+              "field": "input_3 Phone # Phone",
+              "type": "tel",
+              "required": false
+            },
+            {
+              "field": "input_4 Email Email",
+              "type": "email",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "iframes": [
+        "https://www.googletagmanager.com/ns.html?id=GTM-KPH9CN9",
+        "https://maps.google.com/maps?q=Calvary%20Healing%20Center%20720%20E.%20Montebello%20Ave.%20Phoenix%2C%20AZ%2085014&t=m&z=10&output=embed&iwloc=near"
+      ],
+      "schema_types": [],
+      "schema_parse_errors": 0,
+      "schema_has": {
+        "address": false,
+        "telephone": false,
+        "geo": false,
+        "aggregateRating": false,
+        "medicalSpecialty": false,
+        "availableService": false,
+        "openingHours": false,
+        "openingHoursSpecification": false
+      },
+      "internal_links": [
+        "https://calvarycenter.com/",
+        "https://calvarycenter.com/about-us/",
+        "https://calvarycenter.com/about-us/licensing-accreditation/",
+        "https://calvarycenter.com/about-us/our-staff/",
+        "https://calvarycenter.com/about-us/philosophy-mission/",
+        "https://calvarycenter.com/about-us/photo-gallery/",
+        "https://calvarycenter.com/addiction-treatment-programs/",
+        "https://calvarycenter.com/addiction-treatment-programs/cbt-therapy/",
+        "https://calvarycenter.com/addiction-treatment-programs/dialectical-behavior-therapy/",
+        "https://calvarycenter.com/addiction-treatment-programs/group-therapy-for-addiction/",
+        "https://calvarycenter.com/addiction-treatment-programs/mat-therapy/",
+        "https://calvarycenter.com/admissions/",
+        "https://calvarycenter.com/admissions/insurance-information/",
+        "https://calvarycenter.com/blog/",
+        "https://calvarycenter.com/blog/author/andrea-pattonuhsinc-com/",
+        "https://calvarycenter.com/blog/category/uncategorized/",
+        "https://calvarycenter.com/blog/important-questions-to-ask-a-phoenix-treatment-center/",
+        "https://calvarycenter.com/blog/should-you-worry-about-your-summer-drinking-habits/",
+        "https://calvarycenter.com/blog/what-is-tranq-dope/",
+        "https://calvarycenter.com/contact-us/",
+        "https://calvarycenter.com/locations/",
+        "https://calvarycenter.com/locations/calvary-healing-center-main-campus/",
+        "https://calvarycenter.com/locations/calvary-healing-center-metro-outpatient/",
+        "https://calvarycenter.com/locations/calvary-healing-center-west-valley/",
+        "https://calvarycenter.com/newsroom/",
+        "https://calvarycenter.com/no-surprises-act/",
+        "https://calvarycenter.com/nondiscrimination-notice/",
+        "https://calvarycenter.com/programs-and-services/",
+        "https://calvarycenter.com/programs-and-services/detox-program/",
+        "https://calvarycenter.com/programs-and-services/dual-diagnosis/",
+        "https://calvarycenter.com/programs-and-services/faith-based-programming/",
+        "https://calvarycenter.com/programs-and-services/family-program/",
+        "https://calvarycenter.com/programs-and-services/inpatient-treatment/",
+        "https://calvarycenter.com/programs-and-services/iop-program/",
+        "https://calvarycenter.com/programs-and-services/outpatient-programs/",
+        "https://calvarycenter.com/programs-and-services/telehealth/",
+        "https://calvarycenter.com/sitemap/",
+        "https://calvarycenter.com/standard-services/",
+        "https://calvarycenter.com/substance-treatment/",
+        "https://calvarycenter.com/substance-treatment/alcohol-treatment/",
+        "https://calvarycenter.com/substance-treatment/benzo-treatment/",
+        "https://calvarycenter.com/substance-treatment/fentanyl-treatment/",
+        "https://calvarycenter.com/substance-treatment/heroin-treatment/",
+        "https://calvarycenter.com/substance-treatment/meth-treatment/",
+        "https://calvarycenter.com/verify-your-benefits/"
+      ],
+      "images": 5,
+      "images_missing_alt": 3
+    }
+  ],
+  "cross": {
+    "competing_for_service": [
+      {
+        "url": "https://calvarycenter.com/programs-and-services/detox-program/",
+        "service_in": [
+          "h1",
+          "url"
+        ],
+        "city_in": [
+          "title"
+        ],
+        "title": "Drug & Alcohol Treatment in Phoenix, AZ | Calvary Healing Center",
+        "h1": [
+          "Drug and Alcohol Detox"
+        ],
+        "words": 762
+      }
+    ],
+    "competing_for_service_and_city": [
+      {
+        "url": "https://calvarycenter.com/programs-and-services/detox-program/",
+        "service_in": [
+          "h1",
+          "url"
+        ],
+        "city_in": [
+          "title"
+        ],
+        "title": "Drug & Alcohol Treatment in Phoenix, AZ | Calvary Healing Center",
+        "h1": [
+          "Drug and Alcohol Detox"
+        ],
+        "words": 762
+      }
+    ],
+    "duplicate_titles": [],
+    "duplicate_h1": [],
+    "duplicate_meta_descriptions": [],
+    "near_duplicate_pages": [],
+    "facts_matrix": {
+      "https://calvarycenter.com/programs-and-services/detox-program/": {
+        "public_insurance": [],
+        "private_insurance": [],
+        "accreditation": [],
+        "state_license": [],
+        "levels_of_care": [
+          "detox",
+          "detoxification",
+          "inpatient",
+          "intensive outpatient",
+          "outpatient"
+        ],
+        "admissions": []
+      },
+      "https://calvarycenter.com/": {
+        "public_insurance": [],
+        "private_insurance": [],
+        "accreditation": [],
+        "state_license": [],
+        "levels_of_care": [
+          "detox",
+          "detoxification",
+          "inpatient",
+          "medication-assisted",
+          "outpatient"
+        ],
+        "admissions": []
+      },
+      "https://calvarycenter.com/blog/important-questions-to-ask-a-phoenix-treatment-center/": {
+        "public_insurance": [],
+        "private_insurance": [],
+        "accreditation": [],
+        "state_license": [],
+        "levels_of_care": [
+          "detox",
+          "inpatient",
+          "intensive outpatient",
+          "outpatient"
+        ],
+        "admissions": []
+      }
+    },
+    "links_between_competing_pages": []
+  },
+  "pagespeed": []
+}
