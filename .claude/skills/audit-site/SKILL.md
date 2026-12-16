@@ -7,7 +7,7 @@ description: The SEO audit workflow. Use for any request to audit a website, e.g
 
 A request names a site, a service and a city ("Audit example.com for detox in Phoenix, AZ"). Work out everything else. Read `CLAUDE.md` first: its rules apply to every stage. Stage numbers match the README. Everything goes in one run folder, `reports/<domain>-<date>/`.
 
-**Each run is independent.** If an earlier run exists (in `reports/` or in git history), don't open its findings, memo or benchmark until this run's memo is written. Regenerate every file; compare with the earlier run only in the closing summary.
+**Each run stands alone.** It works from the evidence and the site only. Never open or mention earlier runs (in `reports/` or in git history). If this run's folder already exists, empty it first; git history keeps the old files.
 
 ## 1. Inputs
 
@@ -63,7 +63,7 @@ python audit.py https://<domain> --query "<main search>" --service <service> --c
 node tools/capture.mjs reports/<run> <homepage> <page the Business Profile links to> <main service page> ...
 ```
 
-Open every phone screenshot: the numbers miss what a screenshot shows (a chat bubble over the call bar). If bot protection blocks the browser, record it. If an earlier run's screenshots exist in the folder, keep them only for pages this run couldn't capture, and label them with their date. Never work around bot protection.
+Open every phone screenshot: the numbers miss what a screenshot shows (a chat bubble over the call bar). If bot protection blocks the browser, record it. Never work around bot protection.
 
 ## 7. Benchmark (skyscraper, from data)
 
@@ -79,4 +79,4 @@ Write `findings.md`: first the searches the site targets (stage 3), then one lin
 
 ## 10. Rank and write
 
-Use the `write-memo` skill. Then tell the person, briefly: the five in order, what changed since the previous run if there was one, and which findings rest on a single capture or a single AI run, so they check those by hand before the memo goes anywhere.
+Use the `write-memo` skill. Then tell the person, briefly: the five in order, and which findings rest on a single capture or a single AI run, so they check those by hand before the memo goes anywhere.
