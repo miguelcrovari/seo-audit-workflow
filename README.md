@@ -10,6 +10,14 @@ It splits the work the way it should be split:
 
 Nothing the script writes is a diagnosis. Every report ends with what it could **not** check.
 
+The full design, stage by stage, is in [`docs/workflow-draft.md`](docs/workflow-draft.md).
+
+## Skills
+
+| Skill | Source | Does |
+|---|---|---|
+| [`cro`](.claude/skills/cro/) | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills), MIT, vendored unchanged | Conversion review of a page or form: value proposition, CTA, phone-first first screen, trust, objections, friction |
+
 ## Run it
 
 ```bash
