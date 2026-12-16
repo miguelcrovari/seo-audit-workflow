@@ -1,6 +1,6 @@
 # SEO audit evidence: https://purposehealingcenter.com/
 
-Run 2026-12-16T15:45:54 · query **alcohol detox phoenix** · service **detox** · city **phoenix** · 25 pages fetched · user agent `seo-audit-workflow/0.1 (+https://github.com/miguelcrovari/seo-audit-workflow)`
+Run 2026-12-16T17:27:37 · query **alcohol detox phoenix** · service **detox** · city **phoenix** · 25 pages fetched · user agent `seo-audit-workflow/0.1 (+https://github.com/miguelcrovari/seo-audit-workflow)`
 
 Everything below was **measured by the script** from the site's public HTML. It is evidence, not a diagnosis: the `audit-site` skill turns it into findings, and a person checks them.
 
@@ -27,8 +27,29 @@ Everything below was **measured by the script** from the site's public HTML. It 
 
 > robots.txt is only the stated rule. A firewall or bot-protection service (e.g. Cloudflare) can still block real AI crawlers. That is **not testable from outside**; check the firewall/bot logs with access.
 
-## 2. Site size and templated pages
+## 2. Site size, main service pages and templated pages
 
+- Main service pages in the site's own menus: **30** (audited first, after the homepage)
+  - Phoenix Detox: https://purposehealingcenter.com/phoenix-detox/
+  - Phoenix Inpatient: https://purposehealingcenter.com/phoenix-inpatient-rehab/
+  - Phoenix Outpatient: https://purposehealingcenter.com/intensive-outpatient-program-phoenix-az/
+  - Scottsdale Detox: https://purposehealingcenter.com/scottsdale-arizona-drug-detox/
+  - Cocaine: https://purposehealingcenter.com/medical-detox/cocaine/
+  - Fentanyl: https://purposehealingcenter.com/medical-detox/fentanyl/
+  - Heroin: https://purposehealingcenter.com/medical-detox/heroin/
+  - Medical Detox: https://purposehealingcenter.com/medical-detox/
+  - Our Alumni Program: https://purposehealingcenter.com/arizona/rehab-alumni-program/
+  - In-Network Rehab: https://purposehealingcenter.com/in-network-rehab/
+  - Magellan: https://purposehealingcenter.com/does-magellan-cover-drug-and-alcohol-rehab/
+  - Scottsdale Inpatient: https://purposehealingcenter.com/residential-inpatient-rehab-arizona/
+  - Scottsdale Outpatient: https://purposehealingcenter.com/intensive-outpatient-program-scottsdale/
+  - Alcohol: https://purposehealingcenter.com/alcohol-rehab-arizona/
+  - Benzodiazepines: https://purposehealingcenter.com/benzo-rehab-arizona/
+  - Marijuana: https://purposehealingcenter.com/arizona/marijuana-addiction-treatment/
+  - Meth: https://purposehealingcenter.com/meth-rehab-arizona/
+  - Opioids: https://purposehealingcenter.com/opioid-rehab-arizona/
+  - Bipolar Disorder Treatment: https://purposehealingcenter.com/mental-health-arizona/bipolar-disorder-treatment/
+  - Depression Treatment: https://purposehealingcenter.com/mental-health-arizona/depression-treatment/
 - Sitemap URLs found: **595** (from 2 sitemap files).
 - URL families that share one pattern with one varying word (often location or doorway pages):
   - `how/long/does/*/stay/in/your/system`: 21 URLs, e.g. https://purposehealingcenter.com/how-long-does-adderall-stay-in-your-system/, https://purposehealingcenter.com/how-long-does-alcohol-stay-in-your-system/, https://purposehealingcenter.com/how-long-does-ambien-stay-in-your-system/, https://purposehealingcenter.com/how-long-does-ativan-stay-in-your-system/
@@ -44,6 +65,10 @@ Everything below was **measured by the script** from the site's public HTML. It 
 | URL | Service term in | City term in | Main words | H1 |
 |---|---|---|---|---|
 | https://purposehealingcenter.com/phoenix-detox/ | title, h1, url | title, h1, url | 2899 | Our Phoenix Detox Center Services |
+| https://purposehealingcenter.com/scottsdale-arizona-drug-detox/ | title, h1, url | - | 2405 | Scottsdale Arizona Drug Detox Centers |
+| https://purposehealingcenter.com/medical-detox/cocaine/ | title, h1, url | - | 2257 | Our Cocaine Detox in Arizona |
+| https://purposehealingcenter.com/medical-detox/fentanyl/ | title, h1, url | - | 1614 | Fentanyl Detox in Arizona |
+| https://purposehealingcenter.com/medical-detox/heroin/ | title, h1, url | - | 2167 | Medical Heroin Detox in Arizona |
 | https://purposehealingcenter.com/medical-detox/ | title, h1, url | - | 2031 | JCAHO-Accredited Medical Detox in Arizona: Purpose Healing Center |
 | https://purposehealingcenter.com/north-phoenix-detox/ | title, h1, url | title, h1, url | 946 | North Phoenix Rehab: Detox and Residential Options |
 | https://purposehealingcenter.com/downtown-phoenix-detox/ | title, h1, url | title, h1, url | 931 | Downtown Phoenix Detox: Rapid Access Recovery in Phoenix, Arizona |
@@ -52,31 +77,24 @@ Everything below was **measured by the script** from the site's public HTML. It 
 | https://purposehealingcenter.com/fentanyl-detox-guide/ | title, h1, url | - | 912 | Fentanyl Detox: Managing Overdose Risk |
 | https://purposehealingcenter.com/opioid-detox-mat/ | title, h1, url | - | 1010 | Opioid and Fentanyl Detox: Medication-Assisted Treatment Explained |
 | https://purposehealingcenter.com/medical-detox-programs/ | title, h1, url | - | 1103 | Medical Detox: What to Expect and How It Keeps You Safe |
-| https://purposehealingcenter.com/medical-detox/cocaine/ | title, h1, url | - | 2257 | Our Cocaine Detox in Arizona |
-| https://purposehealingcenter.com/medical-detox/heroin/ | title, h1, url | - | 2167 | Medical Heroin Detox in Arizona |
-| https://purposehealingcenter.com/medical-detox/fentanyl/ | title, h1, url | - | 1614 | Fentanyl Detox in Arizona |
-| https://purposehealingcenter.com/detox-arizona/ | title, h1, url | - | 1860 | Accredited Detox Centers in Arizona |
-| https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-and-diarrhea/ | url | - | 1387 | Alcohol Withdrawal And Diarrhea |
-| https://purposehealingcenter.com/medical-detox/ketamine/ | title, h1, url | - | 1766 | Medically Supervised Ketamine Detox and Addiction Treatment |
-| https://purposehealingcenter.com/medical-detox/alcohol-shakes-tremors/ | url | - | 1848 | Addressing Alcohol Shakes and Tremors Safely |
-| https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-stomach-pain/ | url | - | 1463 | Addressing Alcohol Withdrawal Stomach Pain |
-| https://purposehealingcenter.com/medical-detox/ketamine/is-ketamine-addictive/ | url | - | 1776 | Is Ketamine Addictive? |
-| https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-hypertension/ | url | - | 1856 | Alcohol Withdrawal Hypertension |
-| https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-and-high-blood-pressure/ | url | - | 1915 | Alcohol Withdrawal And High Blood Pressure |
-| https://purposehealingcenter.com/medical-detox/alcohol-detox-at-home/ | title, h1, url | - | 2221 | Alcohol Detox at Home: Risks and Realities |
 
 - Pages with **both** the service and the city in title, H1 or URL: **3**. More than one is a cannibalisation risk (Google has to pick which page answers the search). Confirm with a `site:` search and Search Console's Pages report for the query.
-- Internal links between these competing pages: 117.
+- Internal links between these competing pages: 72.
 
 ## 4. The facts a caller needs, page by page
 
 | Page | public_insurance | private_insurance | accreditation | state_license | levels_of_care | admissions | License no. |
 |---|---|---|---|---|---|---|---|
 | https://purposehealingcenter.com/locations-arizona-phoenix/ | AHCCCS, Medicaid | Ambetter, Blue Cross, GEHA, Molina | JCAHO, Joint Commission | Department of Health Services, license no, licensed by | IOP, PHP, detox, inpatient, intensive outpatient, outpatient, partial hospitalization, residential | transportation | BH8159, IFBH12074 |
-| https://purposehealingcenter.com/phoenix-detox/ | **none** | **none** | Joint Commission | **none** | detox, detoxification, inpatient, medication-assisted, outpatient, residential | 24/7, free assessment | - |
-| https://purposehealingcenter.com/medical-detox/ | **none** | **none** | JCAHO | **none** | MAT, PHP, detox, detoxification, inpatient, medication-assisted, outpatient, partial hospitalization, residential | 24/7 | - |
-| https://purposehealingcenter.com/alcohol-rehab-arizona/ | **none** | **none** | Joint Commission | **none** | IOP, PHP, detox, detoxification, inpatient, intensive outpatient, outpatient, partial hospitalization, residential | 24/7, transportation | - |
 | https://purposehealingcenter.com/ | AHCCCS, Medicare | **none** | Joint Commission | **none** | IOP, MAT, PHP, detox, detoxification, inpatient, intensive outpatient, outpatient, partial hospitalization, residential | 24/7, transportation, verify insurance | - |
+| https://purposehealingcenter.com/phoenix-detox/ | **none** | **none** | Joint Commission | **none** | detox, detoxification, inpatient, medication-assisted, outpatient, residential | 24/7, free assessment | - |
+| https://purposehealingcenter.com/residential-inpatient-rehab-arizona/ | AHCCCS | **none** | Joint Commission | **none** | detox, detoxification, inpatient, outpatient, residential | **none** | - |
+| https://purposehealingcenter.com/intensive-outpatient-program-phoenix-az/ | AHCCCS | **none** | JCAHO | **none** | IOP, detox, detoxification, inpatient, intensive outpatient, medication-assisted, outpatient, partial hospitalization, residential | 24/7, verify insurance | - |
+| https://purposehealingcenter.com/scottsdale-arizona-drug-detox/ | **none** | **none** | JCAHO | **none** | detox, detoxification, inpatient, intensive outpatient, outpatient, partial hospitalization | 24/7, free assessment, verify insurance | - |
+| https://purposehealingcenter.com/medical-detox/cocaine/ | **none** | **none** | Joint Commission | **none** | IOP, PHP, detox, inpatient, intensive outpatient, outpatient, partial hospitalization | 24/7 | - |
+| https://purposehealingcenter.com/medical-detox/fentanyl/ | AHCCCS | **none** | Joint Commission | **none** | detox, detoxification, inpatient, medication-assisted, outpatient, residential | 24/7 | - |
+| https://purposehealingcenter.com/medical-detox/heroin/ | AHCCCS, Medicaid | **none** | JCAHO, Joint Commission | **none** | MAT, detox, detoxification, inpatient, intensive outpatient, medication-assisted, outpatient, partial hospitalization | **none** | - |
+| https://purposehealingcenter.com/medical-detox/ | **none** | **none** | JCAHO | **none** | MAT, PHP, detox, detoxification, inpatient, medication-assisted, outpatient, partial hospitalization, residential | 24/7 | - |
 | https://purposehealingcenter.com/north-phoenix-detox/ | AHCCCS, Medicare | **none** | Joint Commission | **none** | detox, detoxification, inpatient, intensive outpatient, outpatient, partial hospitalization, residential | 24/7, verify insurance | - |
 | https://purposehealingcenter.com/downtown-phoenix-detox/ | AHCCCS, Medicare | **none** | Joint Commission | **none** | detox, detoxification, inpatient, intensive outpatient, outpatient, partial hospitalization, residential | 24/7, same-day, verify insurance | - |
 | https://purposehealingcenter.com/alcohol-detox-guide/ | AHCCCS, Medicare | **none** | Joint Commission | **none** | detox, detoxification, inpatient, intensive outpatient, medication-assisted, outpatient, partial hospitalization, residential | 24/7, verify insurance | - |
@@ -85,37 +103,52 @@ Everything below was **measured by the script** from the site's public HTML. It 
 | https://purposehealingcenter.com/fentanyl-detox-guide/ | AHCCCS, Medicare | **none** | Joint Commission | **none** | detox, detoxification, inpatient, intensive outpatient, outpatient, partial hospitalization, residential | 24/7, verify insurance | - |
 | https://purposehealingcenter.com/opioid-detox-mat/ | AHCCCS | **none** | **none** | **none** | IOP, MAT, detox, detoxification, inpatient, intensive outpatient, medication-assisted, outpatient, partial hospitalization, residential | 24/7, verify insurance | - |
 | https://purposehealingcenter.com/medical-detox-programs/ | AHCCCS, Medicare | **none** | CARF, Joint Commission, NAATP | Department of Health Services | IOP, PHP, detox, inpatient, intensive outpatient, outpatient, partial hospitalization, residential | verify insurance | - |
-| https://purposehealingcenter.com/medical-detox/cocaine/ | **none** | **none** | Joint Commission | **none** | IOP, PHP, detox, inpatient, intensive outpatient, outpatient, partial hospitalization | 24/7 | - |
-| https://purposehealingcenter.com/medical-detox/heroin/ | AHCCCS, Medicaid | **none** | JCAHO, Joint Commission | **none** | MAT, detox, detoxification, inpatient, intensive outpatient, medication-assisted, outpatient, partial hospitalization | **none** | - |
-| https://purposehealingcenter.com/medical-detox/fentanyl/ | AHCCCS | **none** | Joint Commission | **none** | detox, detoxification, inpatient, medication-assisted, outpatient, residential | 24/7 | - |
-| https://purposehealingcenter.com/detox-arizona/ | AHCCCS | **none** | JCAHO | **none** | detox, detoxification, inpatient, intensive outpatient, outpatient, partial hospitalization | transportation | - |
-| https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-and-diarrhea/ | AHCCCS | **none** | **none** | **none** | detox, inpatient, intensive outpatient, outpatient, partial hospitalization | **none** | - |
-| https://purposehealingcenter.com/medical-detox/ketamine/ | AHCCCS | **none** | **none** | **none** | detox, inpatient, intensive outpatient, outpatient, partial hospitalization | **none** | - |
-| https://purposehealingcenter.com/medical-detox/alcohol-shakes-tremors/ | **none** | **none** | **none** | **none** | detox, detoxification | **none** | - |
-| https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-stomach-pain/ | AHCCCS | **none** | **none** | **none** | detox | 24/7 | - |
-| https://purposehealingcenter.com/medical-detox/ketamine/is-ketamine-addictive/ | **none** | **none** | **none** | **none** | detox, inpatient, intensive outpatient, outpatient, partial hospitalization, residential | **none** | - |
-| https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-hypertension/ | AHCCCS | **none** | JCAHO | **none** | detox, outpatient, residential | **none** | - |
-| https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-and-high-blood-pressure/ | AHCCCS | **none** | **none** | **none** | detox, detoxification, inpatient, outpatient, residential | 24/7 | - |
-| https://purposehealingcenter.com/medical-detox/alcohol-detox-at-home/ | **none** | **none** | Joint Commission | **none** | IOP, MAT, PHP, detox, inpatient, intensive outpatient, medication-assisted, outpatient, partial hospitalization | **none** | - |
+| https://purposehealingcenter.com/rehab-alumni-program/ | **none** | **none** | **none** | **none** | intensive outpatient, outpatient, residential | **none** | - |
+| https://purposehealingcenter.com/in-network-rehab/ | AHCCCS, TRICARE | Aetna, Ambetter, Blue Cross, Cigna, Magellan, Molina, UnitedHealthcare | **none** | **none** | inpatient, outpatient, residential | 24/7 | - |
+| https://purposehealingcenter.com/does-magellan-cover-drug-and-alcohol-rehab/ | **none** | Magellan | **none** | **none** | IOP, PHP, detox, inpatient, intensive outpatient, medication-assisted, outpatient, partial hospitalization, residential | 24/7, verify insurance | - |
+| https://purposehealingcenter.com/residential-inpatient-rehab-arizona/ | AHCCCS | **none** | Joint Commission | **none** | detox, detoxification, inpatient, outpatient, residential | **none** | - |
+| https://purposehealingcenter.com/intensive-outpatient-program-scottsdale/ | AHCCCS, Medicaid | **none** | Joint Commission | **none** | IOP, PHP, detox, inpatient, intensive outpatient, medication-assisted, outpatient, partial hospitalization, residential | 24/7, verify insurance | - |
+| https://purposehealingcenter.com/alcohol-rehab-arizona/ | **none** | **none** | Joint Commission | **none** | IOP, PHP, detox, detoxification, inpatient, intensive outpatient, outpatient, partial hospitalization, residential | 24/7, transportation | - |
+| https://purposehealingcenter.com/benzo-rehab-arizona/ | AHCCCS | **none** | **none** | **none** | detox, inpatient, intensive outpatient, outpatient, residential | 24/7 | - |
 
 Only in the menu, header or footer (repeated site-wide, not this page's content):
 - https://purposehealingcenter.com/locations-arizona-phoenix/: public_insurance: TRICARE
 - https://purposehealingcenter.com/locations-arizona-phoenix/: private_insurance: Aetna, Cigna, Humana, Magellan
 - https://purposehealingcenter.com/locations-arizona-phoenix/: admissions: verify insurance
+- https://purposehealingcenter.com/: public_insurance: TRICARE
+- https://purposehealingcenter.com/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
 - https://purposehealingcenter.com/phoenix-detox/: public_insurance: AHCCCS, TRICARE
 - https://purposehealingcenter.com/phoenix-detox/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
 - https://purposehealingcenter.com/phoenix-detox/: levels_of_care: IOP, intensive outpatient, partial hospitalization
 - https://purposehealingcenter.com/phoenix-detox/: admissions: transportation, verify insurance
+- https://purposehealingcenter.com/residential-inpatient-rehab-arizona/: public_insurance: Medicaid, Medicare, TRICARE
+- https://purposehealingcenter.com/residential-inpatient-rehab-arizona/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
+- https://purposehealingcenter.com/residential-inpatient-rehab-arizona/: levels_of_care: IOP, intensive outpatient, partial hospitalization
+- https://purposehealingcenter.com/residential-inpatient-rehab-arizona/: admissions: transportation, verify insurance
+- https://purposehealingcenter.com/intensive-outpatient-program-phoenix-az/: public_insurance: TRICARE
+- https://purposehealingcenter.com/intensive-outpatient-program-phoenix-az/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
+- https://purposehealingcenter.com/intensive-outpatient-program-phoenix-az/: admissions: transportation
+- https://purposehealingcenter.com/scottsdale-arizona-drug-detox/: public_insurance: AHCCCS, TRICARE
+- https://purposehealingcenter.com/scottsdale-arizona-drug-detox/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
+- https://purposehealingcenter.com/scottsdale-arizona-drug-detox/: levels_of_care: IOP, residential
+- https://purposehealingcenter.com/scottsdale-arizona-drug-detox/: admissions: transportation
+- https://purposehealingcenter.com/medical-detox/cocaine/: public_insurance: AHCCCS, TRICARE
+- https://purposehealingcenter.com/medical-detox/cocaine/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
+- https://purposehealingcenter.com/medical-detox/cocaine/: levels_of_care: residential
+- https://purposehealingcenter.com/medical-detox/cocaine/: admissions: transportation, verify insurance
+- https://purposehealingcenter.com/medical-detox/fentanyl/: public_insurance: TRICARE
+- https://purposehealingcenter.com/medical-detox/fentanyl/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
+- https://purposehealingcenter.com/medical-detox/fentanyl/: levels_of_care: IOP, intensive outpatient, partial hospitalization
+- https://purposehealingcenter.com/medical-detox/fentanyl/: admissions: transportation, verify insurance
+- https://purposehealingcenter.com/medical-detox/heroin/: public_insurance: TRICARE
+- https://purposehealingcenter.com/medical-detox/heroin/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
+- https://purposehealingcenter.com/medical-detox/heroin/: levels_of_care: IOP, residential
+- https://purposehealingcenter.com/medical-detox/heroin/: admissions: transportation, verify insurance
 - https://purposehealingcenter.com/medical-detox/: public_insurance: AHCCCS, Medicaid, TRICARE
 - https://purposehealingcenter.com/medical-detox/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
 - https://purposehealingcenter.com/medical-detox/: accreditation: Joint Commission
 - https://purposehealingcenter.com/medical-detox/: levels_of_care: IOP, intensive outpatient
 - https://purposehealingcenter.com/medical-detox/: admissions: transportation, verify insurance
-- https://purposehealingcenter.com/alcohol-rehab-arizona/: public_insurance: AHCCCS, TRICARE
-- https://purposehealingcenter.com/alcohol-rehab-arizona/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
-- https://purposehealingcenter.com/alcohol-rehab-arizona/: admissions: verify insurance
-- https://purposehealingcenter.com/: public_insurance: TRICARE
-- https://purposehealingcenter.com/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
 - https://purposehealingcenter.com/north-phoenix-detox/: public_insurance: TRICARE
 - https://purposehealingcenter.com/north-phoenix-detox/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
 - https://purposehealingcenter.com/north-phoenix-detox/: levels_of_care: IOP
@@ -144,64 +177,39 @@ Only in the menu, header or footer (repeated site-wide, not this page's content)
 - https://purposehealingcenter.com/medical-detox-programs/: public_insurance: TRICARE
 - https://purposehealingcenter.com/medical-detox-programs/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
 - https://purposehealingcenter.com/medical-detox-programs/: admissions: transportation
-- https://purposehealingcenter.com/medical-detox/cocaine/: public_insurance: AHCCCS, TRICARE
-- https://purposehealingcenter.com/medical-detox/cocaine/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
-- https://purposehealingcenter.com/medical-detox/cocaine/: levels_of_care: residential
-- https://purposehealingcenter.com/medical-detox/cocaine/: admissions: transportation, verify insurance
-- https://purposehealingcenter.com/medical-detox/heroin/: public_insurance: TRICARE
-- https://purposehealingcenter.com/medical-detox/heroin/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
-- https://purposehealingcenter.com/medical-detox/heroin/: levels_of_care: IOP, residential
-- https://purposehealingcenter.com/medical-detox/heroin/: admissions: transportation, verify insurance
-- https://purposehealingcenter.com/medical-detox/fentanyl/: public_insurance: TRICARE
-- https://purposehealingcenter.com/medical-detox/fentanyl/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
-- https://purposehealingcenter.com/medical-detox/fentanyl/: levels_of_care: IOP, intensive outpatient, partial hospitalization
-- https://purposehealingcenter.com/medical-detox/fentanyl/: admissions: transportation, verify insurance
-- https://purposehealingcenter.com/detox-arizona/: public_insurance: TRICARE
-- https://purposehealingcenter.com/detox-arizona/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
-- https://purposehealingcenter.com/detox-arizona/: levels_of_care: IOP, residential
-- https://purposehealingcenter.com/detox-arizona/: admissions: verify insurance
-- https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-and-diarrhea/: public_insurance: TRICARE
-- https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-and-diarrhea/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
-- https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-and-diarrhea/: levels_of_care: IOP, residential
-- https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-and-diarrhea/: admissions: transportation, verify insurance
-- https://purposehealingcenter.com/medical-detox/ketamine/: public_insurance: TRICARE
-- https://purposehealingcenter.com/medical-detox/ketamine/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
-- https://purposehealingcenter.com/medical-detox/ketamine/: levels_of_care: IOP, residential
-- https://purposehealingcenter.com/medical-detox/ketamine/: admissions: transportation, verify insurance
-- https://purposehealingcenter.com/medical-detox/alcohol-shakes-tremors/: public_insurance: AHCCCS, TRICARE
-- https://purposehealingcenter.com/medical-detox/alcohol-shakes-tremors/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
-- https://purposehealingcenter.com/medical-detox/alcohol-shakes-tremors/: levels_of_care: IOP, inpatient, intensive outpatient, outpatient, partial hospitalization, residential
-- https://purposehealingcenter.com/medical-detox/alcohol-shakes-tremors/: admissions: transportation, verify insurance
-- https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-stomach-pain/: public_insurance: TRICARE
-- https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-stomach-pain/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
-- https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-stomach-pain/: levels_of_care: IOP, inpatient, intensive outpatient, outpatient, partial hospitalization, residential
-- https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-stomach-pain/: admissions: transportation, verify insurance
-- https://purposehealingcenter.com/medical-detox/ketamine/is-ketamine-addictive/: public_insurance: AHCCCS, TRICARE
-- https://purposehealingcenter.com/medical-detox/ketamine/is-ketamine-addictive/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
-- https://purposehealingcenter.com/medical-detox/ketamine/is-ketamine-addictive/: levels_of_care: IOP
-- https://purposehealingcenter.com/medical-detox/ketamine/is-ketamine-addictive/: admissions: transportation, verify insurance
-- https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-hypertension/: public_insurance: TRICARE
-- https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-hypertension/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
-- https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-hypertension/: levels_of_care: IOP, inpatient, intensive outpatient, partial hospitalization
-- https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-hypertension/: admissions: transportation, verify insurance
-- https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-and-high-blood-pressure/: public_insurance: TRICARE
-- https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-and-high-blood-pressure/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
-- https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-and-high-blood-pressure/: levels_of_care: IOP, intensive outpatient, partial hospitalization
-- https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-and-high-blood-pressure/: admissions: transportation, verify insurance
-- https://purposehealingcenter.com/medical-detox/alcohol-detox-at-home/: public_insurance: AHCCCS, TRICARE
-- https://purposehealingcenter.com/medical-detox/alcohol-detox-at-home/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
-- https://purposehealingcenter.com/medical-detox/alcohol-detox-at-home/: levels_of_care: residential
-- https://purposehealingcenter.com/medical-detox/alcohol-detox-at-home/: admissions: transportation, verify insurance
+- https://purposehealingcenter.com/rehab-alumni-program/: public_insurance: AHCCCS, TRICARE
+- https://purposehealingcenter.com/rehab-alumni-program/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
+- https://purposehealingcenter.com/rehab-alumni-program/: levels_of_care: IOP, detox, inpatient, partial hospitalization
+- https://purposehealingcenter.com/rehab-alumni-program/: admissions: transportation, verify insurance
+- https://purposehealingcenter.com/in-network-rehab/: private_insurance: GEHA, Humana
+- https://purposehealingcenter.com/in-network-rehab/: levels_of_care: IOP, detox, intensive outpatient, partial hospitalization
+- https://purposehealingcenter.com/in-network-rehab/: admissions: transportation, verify insurance
+- https://purposehealingcenter.com/does-magellan-cover-drug-and-alcohol-rehab/: public_insurance: AHCCCS, TRICARE
+- https://purposehealingcenter.com/does-magellan-cover-drug-and-alcohol-rehab/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Molina
+- https://purposehealingcenter.com/does-magellan-cover-drug-and-alcohol-rehab/: admissions: transportation
+- https://purposehealingcenter.com/residential-inpatient-rehab-arizona/: public_insurance: Medicaid, Medicare, TRICARE
+- https://purposehealingcenter.com/residential-inpatient-rehab-arizona/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
+- https://purposehealingcenter.com/residential-inpatient-rehab-arizona/: levels_of_care: IOP, intensive outpatient, partial hospitalization
+- https://purposehealingcenter.com/residential-inpatient-rehab-arizona/: admissions: transportation, verify insurance
+- https://purposehealingcenter.com/intensive-outpatient-program-scottsdale/: public_insurance: TRICARE
+- https://purposehealingcenter.com/intensive-outpatient-program-scottsdale/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
+- https://purposehealingcenter.com/intensive-outpatient-program-scottsdale/: admissions: transportation
+- https://purposehealingcenter.com/alcohol-rehab-arizona/: public_insurance: AHCCCS, TRICARE
+- https://purposehealingcenter.com/alcohol-rehab-arizona/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
+- https://purposehealingcenter.com/alcohol-rehab-arizona/: admissions: verify insurance
+- https://purposehealingcenter.com/benzo-rehab-arizona/: public_insurance: TRICARE
+- https://purposehealingcenter.com/benzo-rehab-arizona/: private_insurance: Aetna, Ambetter, Blue Cross, Cigna, GEHA, Humana, Magellan, Molina
+- https://purposehealingcenter.com/benzo-rehab-arizona/: levels_of_care: IOP, partial hospitalization
+- https://purposehealingcenter.com/benzo-rehab-arizona/: admissions: transportation, verify insurance
 
 Only in image alt text (an image badge, not readable text):
+- https://purposehealingcenter.com/intensive-outpatient-program-phoenix-az/: accreditation: Joint Commission
+- https://purposehealingcenter.com/scottsdale-arizona-drug-detox/: accreditation: Joint Commission
 - https://purposehealingcenter.com/opioid-detox-mat/: accreditation: Joint Commission
-- https://purposehealingcenter.com/detox-arizona/: accreditation: Joint Commission
-- https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-and-diarrhea/: accreditation: Joint Commission
-- https://purposehealingcenter.com/medical-detox/ketamine/: accreditation: Joint Commission
-- https://purposehealingcenter.com/medical-detox/alcohol-shakes-tremors/: accreditation: Joint Commission
-- https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-stomach-pain/: accreditation: Joint Commission
-- https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-hypertension/: accreditation: Joint Commission
-- https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-and-high-blood-pressure/: accreditation: Joint Commission
+- https://purposehealingcenter.com/rehab-alumni-program/: accreditation: Joint Commission
+- https://purposehealingcenter.com/in-network-rehab/: accreditation: Joint Commission
+- https://purposehealingcenter.com/does-magellan-cover-drug-and-alcohol-rehab/: accreditation: Joint Commission
+- https://purposehealingcenter.com/benzo-rehab-arizona/: accreditation: Joint Commission
 
 > The table is the page's own content (menus, header, footer and forms removed). A badge that is only an image with no alt text is invisible to this check. Removing the menu relies on standard HTML tags; on an unusual theme, compare one page by hand.
 
@@ -230,61 +238,6 @@ Only in image alt text (an image badge, not readable text):
 - Structured data types: BreadcrumbList, ImageObject, ListItem, MedicalBusiness, Offer, Organization, PaymentMethod, Place, PostalAddress, Service
 - Images: 19, missing alt: 2
 
-### https://purposehealingcenter.com/phoenix-detox/
-
-- Title (60 chars): Phoenix Detox Services | Purpose Healing | Get Support Today
-- H1: Our Phoenix Detox Center Services
-- Meta description: Are you looking for a medical detox facility in Arizona? Get details on our Phoenix detox services and how we can support recovery. Contact us now!
-- Canonical: https://purposehealingcenter.com/phoenix-detox/ · noindex: no
-- Main-content words: 2899
-- "detox": title yes, H1 yes, URL yes, 71× (2.45 per 100 words)
-- "phoenix": title yes, H1 yes, URL yes, 16× (0.55 per 100 words)
-- Service + city phrases: 14 · "near me": 2
-- **Repeated text blocks on this page: 3**
-  - 2×: "Detoxification, or detox, is the process where the body naturally expels drugs or alcohol. While this is an essential component in the recov…"
-  - 2×: "The main aim of detox is to manage and mitigate the withdrawal symptoms, with healthcare providers ensuring adherence to high-quality standa…"
-  - 2×: "Medical professionals assess the individual’s current state. This includes assessing the nature and extent of their addiction. It also cover…"
-- SEO automation attributes in the HTML: data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
-- Tap-to-call links: 6 (4805793319) · phone numbers in text: 4805793319
-- No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
-- Structured data types: BreadcrumbList, ContactPoint, ImageObject, ListItem, MedicalBusiness, Offer, OfferCatalog, Organization, Place, PostalAddress, Service
-- Images: 19, missing alt: 2
-
-### https://purposehealingcenter.com/medical-detox/
-
-- Title (65 chars): Medical Detox Programs in Scottsdale, AZ | Purpose Healing Center
-- H1: JCAHO-Accredited Medical Detox in Arizona: Purpose Healing Center
-- Meta description: JCAHO-accredited medical detox programs in Arizona. 24/7 physician oversight, safe withdrawal management & AHCCCS/private insurance accepted. Call 24/7.
-- Canonical: https://purposehealingcenter.com/medical-detox/ · noindex: no
-- Main-content words: 2031
-- "detox": title yes, H1 yes, URL yes, 84× (4.14 per 100 words)
-- "phoenix": title no, H1 no, URL no, 1× (0.05 per 100 words)
-- Service + city phrases: 1 · "near me": 0
-- **Text hidden from visitors (inline display:none / hidden): 2 blocks, 96 words.** Could be a tab or accordion; if it is a keyword list, it is hidden text. Check by hand:
-  - `<p class="otto-nlp-module">` 85 words: "medical detox, alcohol, suboxone, benzodiazepines, health, detox, substance abuse, treatment, rehab, recovery, mental health, addiction, alcohol withdrawal, withdrawal symptoms, withdrawal, medicaid, …"
-  - `<p class="otto-missing-keywords-module">` 11 words: "drug detoxification arizona, drug detox arizona, medical detox arizona, detox arizona…"
-- SEO automation attributes in the HTML: data-metasync-otto, data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
-- Tap-to-call links: 7 (4805793319) · phone numbers in text: 4805793319
-- No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
-- Structured data types: BreadcrumbList, ContactPoint, GeoCoordinates, ImageObject, ListItem, MedicalBusiness, Organization, Place, PostalAddress, Service, Thing, WebPage
-- Images: 13, missing alt: 2
-
-### https://purposehealingcenter.com/alcohol-rehab-arizona/
-
-- Title (64 chars): Alcohol Rehab Arizona | AHCCCS Accepted | Purpose Healing Center
-- H1: Alcohol Rehab Arizona
-- Meta description: Find proven alcohol rehab Arizona services at Purpose Healing. Our alcohol treatment programs take AHCCCS and most insurances. Get support!
-- Canonical: https://purposehealingcenter.com/alcohol-rehab-arizona/ · noindex: no
-- Main-content words: 2439
-- "detox": title no, H1 no, URL no, 19× (0.78 per 100 words)
-- "phoenix": title no, H1 no, URL no, 4× (0.16 per 100 words)
-- Service + city phrases: 0 · "near me": 0
-- SEO automation attributes in the HTML: data-metasync-otto, data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
-- Tap-to-call links: 6 (4805793319) · phone numbers in text: 4805793319
-- No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
-- Structured data types: AdministrativeArea, BreadcrumbList, ContactPoint, ImageObject, ListItem, MedicalBusiness, Offer, Organization, Place, PostalAddress, PriceSpecification, Service, ServiceChannel
-- Images: 14, missing alt: 2
-
 ### https://purposehealingcenter.com/
 
 - Title (52 chars): Alcohol and Drug Rehabs in Arizona | Purpose Healing
@@ -308,6 +261,149 @@ Only in image alt text (an image badge, not readable text):
 - No HTML form fields found (a form may load in an iframe or by script: 4 iframes)
 - Structured data types: ContactPoint, HealthInsurancePlan, ImageObject, MedicalBusiness, OpeningHoursSpecification, Organization, Place, PostalAddress, Service, ServiceChannel, Thing, WebPage
 - Images: 45, missing alt: 18
+
+### https://purposehealingcenter.com/phoenix-detox/
+
+- Title (60 chars): Phoenix Detox Services | Purpose Healing | Get Support Today
+- H1: Our Phoenix Detox Center Services
+- Meta description: Are you looking for a medical detox facility in Arizona? Get details on our Phoenix detox services and how we can support recovery. Contact us now!
+- Canonical: https://purposehealingcenter.com/phoenix-detox/ · noindex: no
+- Main-content words: 2899
+- "detox": title yes, H1 yes, URL yes, 71× (2.45 per 100 words)
+- "phoenix": title yes, H1 yes, URL yes, 16× (0.55 per 100 words)
+- Service + city phrases: 14 · "near me": 2
+- **Repeated text blocks on this page: 3**
+  - 2×: "Detoxification, or detox, is the process where the body naturally expels drugs or alcohol. While this is an essential component in the recov…"
+  - 2×: "The main aim of detox is to manage and mitigate the withdrawal symptoms, with healthcare providers ensuring adherence to high-quality standa…"
+  - 2×: "Medical professionals assess the individual’s current state. This includes assessing the nature and extent of their addiction. It also cover…"
+- SEO automation attributes in the HTML: data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
+- Tap-to-call links: 6 (4805793319) · phone numbers in text: 4805793319
+- No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
+- Structured data types: BreadcrumbList, ContactPoint, ImageObject, ListItem, MedicalBusiness, Offer, OfferCatalog, Organization, Place, PostalAddress, Service
+- Images: 19, missing alt: 2
+
+### https://purposehealingcenter.com/residential-inpatient-rehab-arizona/
+
+- Title (70 chars): Residential Inpatient Rehab in Scottsdale, AZ | Purpose Healing Center
+- H1: Our Residential Inpatient Rehab Arizona Programs
+- Meta description: Accredited residential inpatient drug & alcohol rehab in Arizona. 24/7 clinical care, dual diagnosis treatment & AHCCCS/private insurance accepted. Call 24/7.
+- Canonical: https://purposehealingcenter.com/residential-inpatient-rehab-arizona/ · noindex: no
+- Main-content words: 1304
+- "detox": title no, H1 no, URL no, 1× (0.08 per 100 words)
+- "phoenix": title no, H1 no, URL no, 2× (0.15 per 100 words)
+- Service + city phrases: 0 · "near me": 0
+- **Text hidden from visitors (inline display:none / hidden): 1 blocks, 141 words.** Could be a tab or accordion; if it is a keyword list, it is hidden text. Check by hand:
+  - `<p class="otto-nlp-module">` 141 words: "purpose, aim, function, intent, determine, mission, intend, residential treatment, anxiety, depression, detox, addiction, recovery, medical detox, american addiction centers, insurance coverage, subst…"
+- SEO automation attributes in the HTML: data-metasync-otto, data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
+- Tap-to-call links: 5 (4805793319) · phone numbers in text: 4805793319
+- No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
+- Structured data types: AdministrativeArea, Audience, BreadcrumbList, ContactPoint, ImageObject, ListItem, MedicalBusiness, Offer, OfferCatalog, Organization, PostalAddress, Service, ServiceChannel, Thing, WebPage
+- Images: 21, missing alt: 10
+
+### https://purposehealingcenter.com/intensive-outpatient-program-phoenix-az/
+
+- Title (57 chars): Intensive Outpatient Program Phoenix AZ | AHCCCS Accepted
+- H1: Intensive Outpatient Program Phoenix AZ
+- Meta description: Purpose Healing offers Intensive Outpatient Program Phoenix services. Our IOP is Joint Commission accredited, get the details and find help today!
+- Canonical: https://purposehealingcenter.com/intensive-outpatient-program-phoenix-az/ · noindex: no
+- Main-content words: 2227
+- "detox": title no, H1 no, URL no, 1× (0.04 per 100 words)
+- "phoenix": title yes, H1 yes, URL yes, 28× (1.26 per 100 words)
+- Service + city phrases: 0 · "near me": 0
+- **Text hidden from visitors (inline display:none / hidden): 1 blocks, 24 words.** Could be a tab or accordion; if it is a keyword list, it is hidden text. Check by hand:
+  - `<p class="otto-missing-keywords-module">` 24 words: "intensive outpatient program phoenix, intensive outpatient programs in phoenix, iop programs phoenix, intensive outpatient substance abuse program, iop phoenix, intensive outpatient substance abuse tr…"
+- SEO automation attributes in the HTML: data-metasync-otto, data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
+- Tap-to-call links: 4 (4805793319) · phone numbers in text: 4805793319
+- No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
+- Structured data types: Audience, BreadcrumbList, ContactPoint, ImageObject, ListItem, MedicalBusiness, Offer, OfferCatalog, Organization, Place, PostalAddress, Service
+- Images: 31, missing alt: 2
+
+### https://purposehealingcenter.com/scottsdale-arizona-drug-detox/
+
+- Title (56 chars): Our Scottsdale Arizona Drug Detox | In-Network | Purpose
+- H1: Scottsdale Arizona Drug Detox Centers
+- Meta description: Purpose Healing Center is the most effective Scottsdale Arizona drug detox program. Our facility accepts AHCCCS and most insurances. Call now!
+- Canonical: https://purposehealingcenter.com/scottsdale-arizona-drug-detox/ · noindex: no
+- Main-content words: 2405
+- "detox": title yes, H1 yes, URL yes, 44× (1.83 per 100 words)
+- "phoenix": title no, H1 no, URL no, 1× (0.04 per 100 words)
+- Service + city phrases: 0 · "near me": 0
+- **Text hidden from visitors (inline display:none / hidden): 1 blocks, 36 words.** Could be a tab or accordion; if it is a keyword list, it is hidden text. Check by hand:
+  - `<div class="otto-inlinks-module">` 36 words: "Related Pages: medical detox services Phoenix medical detox services Partial Hospitalization Program Arizona Fentanyl detox and treatment Arizona Detox Services Intensive Outpatient Program Scottsdale…"
+- SEO automation attributes in the HTML: data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
+- Tap-to-call links: 6 (4805793319) · phone numbers in text: 4805793319
+- No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
+- Structured data types: Audience, BreadcrumbList, ImageObject, ListItem, MedicalBusiness, Offer, OfferCatalog, Organization, Place, PostalAddress, Service, ServiceChannel, StructuredValue
+- Images: 17, missing alt: 2
+
+### https://purposehealingcenter.com/medical-detox/cocaine/
+
+- Title (60 chars): Cocaine Detox in Arizona | Purpose Healing | AHCCCS Accepted
+- H1: Our Cocaine Detox in Arizona
+- Meta description: Find proven destinations for cocaine detox in Arizona at Purpose. AHCCCS and most insurances are accepted in-network. Get real support today!
+- Canonical: https://purposehealingcenter.com/medical-detox/cocaine/ · noindex: no
+- Main-content words: 2257
+- "detox": title yes, H1 yes, URL yes, 33× (1.46 per 100 words)
+- "phoenix": title no, H1 no, URL no, 0× (0.0 per 100 words)
+- Service + city phrases: 0 · "near me": 0
+- SEO automation attributes in the HTML: data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
+- Tap-to-call links: 4 (4805793319) · phone numbers in text: 4805793319
+- No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
+- Structured data types: AdministrativeArea, BreadcrumbList, ContactPoint, ImageObject, ListItem, MedicalBusiness, Offer, OfferCatalog, Organization, PostalAddress, Service, WebPage
+- Images: 13, missing alt: 2
+
+### https://purposehealingcenter.com/medical-detox/fentanyl/
+
+- Title (57 chars): Our Fentanyl Detox in Arizona | Purpose | AHCCCS Accepted
+- H1: Fentanyl Detox in Arizona
+- Meta description: Find proven support for fentanyl detox in Arizona at locations across the state. AHCCCS and most insurances accepted in-network. Get help today!
+- Canonical: https://purposehealingcenter.com/medical-detox/fentanyl/ · noindex: no
+- Main-content words: 1614
+- "detox": title yes, H1 yes, URL yes, 20× (1.24 per 100 words)
+- "phoenix": title no, H1 no, URL no, 1× (0.06 per 100 words)
+- Service + city phrases: 1 · "near me": 0
+- **Text hidden from visitors (inline display:none / hidden): 1 blocks, 42 words.** Could be a tab or accordion; if it is a keyword list, it is hidden text. Check by hand:
+  - `<div class="otto-inlinks-module">` 42 words: "Related Pages: Arizona detox services fentanyl in cocaine risk Scottsdale drug detox services fentanyl mixed with xylazine heroin detox program cocaine detox and treatment Phoenix alcohol and drug det…"
+- SEO automation attributes in the HTML: data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
+- Tap-to-call links: 4 (4805793319) · phone numbers in text: 4805793319
+- No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
+- Structured data types: Audience, BreadcrumbList, ImageObject, ListItem, MedicalBusiness, OpeningHoursSpecification, Organization, Place, PostalAddress, Service, ServiceChannel, StructuredValue
+- Images: 12, missing alt: 2
+
+### https://purposehealingcenter.com/medical-detox/heroin/
+
+- Title (59 chars): Heroin Detox in Arizona | Purpose Healing | AHCCCS Accepted
+- H1: Medical Heroin Detox in Arizona
+- Meta description: Get support for withdrawal symptoms with our heroin detox in Arizona. Purpose accepts AHCCCS and most insurances. Find info and support today!
+- Canonical: https://purposehealingcenter.com/medical-detox/heroin/ · noindex: no
+- Main-content words: 2167
+- "detox": title yes, H1 yes, URL yes, 40× (1.85 per 100 words)
+- "phoenix": title no, H1 no, URL no, 3× (0.14 per 100 words)
+- Service + city phrases: 1 · "near me": 0
+- SEO automation attributes in the HTML: data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
+- Tap-to-call links: 4 (4805793319) · phone numbers in text: 4805793319
+- No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
+- Structured data types: Audience, BreadcrumbList, ContactPoint, GeoCoordinates, ImageObject, ListItem, MedicalBusiness, Organization, Place, PostalAddress, Service
+- Images: 12, missing alt: 2
+
+### https://purposehealingcenter.com/medical-detox/
+
+- Title (65 chars): Medical Detox Programs in Scottsdale, AZ | Purpose Healing Center
+- H1: JCAHO-Accredited Medical Detox in Arizona: Purpose Healing Center
+- Meta description: JCAHO-accredited medical detox programs in Arizona. 24/7 physician oversight, safe withdrawal management & AHCCCS/private insurance accepted. Call 24/7.
+- Canonical: https://purposehealingcenter.com/medical-detox/ · noindex: no
+- Main-content words: 2031
+- "detox": title yes, H1 yes, URL yes, 84× (4.14 per 100 words)
+- "phoenix": title no, H1 no, URL no, 1× (0.05 per 100 words)
+- Service + city phrases: 1 · "near me": 0
+- **Text hidden from visitors (inline display:none / hidden): 2 blocks, 96 words.** Could be a tab or accordion; if it is a keyword list, it is hidden text. Check by hand:
+  - `<p class="otto-nlp-module">` 85 words: "medical detox, alcohol, suboxone, benzodiazepines, health, detox, substance abuse, treatment, rehab, recovery, mental health, addiction, alcohol withdrawal, withdrawal symptoms, withdrawal, medicaid, …"
+  - `<p class="otto-missing-keywords-module">` 11 words: "drug detoxification arizona, drug detox arizona, medical detox arizona, detox arizona…"
+- SEO automation attributes in the HTML: data-metasync-otto, data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
+- Tap-to-call links: 7 (4805793319) · phone numbers in text: 4805793319
+- No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
+- Structured data types: BreadcrumbList, ContactPoint, GeoCoordinates, ImageObject, ListItem, MedicalBusiness, Organization, Place, PostalAddress, Service, Thing, WebPage
+- Images: 13, missing alt: 2
 
 ### https://purposehealingcenter.com/north-phoenix-detox/
 
@@ -402,7 +498,7 @@ Only in image alt text (an image badge, not readable text):
 - SEO automation attributes in the HTML: data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
 - Tap-to-call links: 3 (4805793319) · phone numbers in text: 4805793319
 - No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
-- Structured data types: BreadcrumbList, ImageObject, ListItem, MedicalBusiness, PostalAddress
+- Structured data types: BlogPosting, BreadcrumbList, ImageObject, ListItem, LocalBusiness, MedicalBusiness, Organization, Person, Place, PostalAddress, WebPage, WebSite
 - Images: 10, missing alt: 2
 
 ### https://purposehealingcenter.com/opioid-detox-mat/
@@ -424,7 +520,7 @@ Only in image alt text (an image badge, not readable text):
 - SEO automation attributes in the HTML: data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
 - Tap-to-call links: 4 (4805793319) · phone numbers in text: 4805793319
 - No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
-- Structured data types: BreadcrumbList, ImageObject, ListItem, MedicalBusiness, PostalAddress
+- Structured data types: BlogPosting, BreadcrumbList, ImageObject, ListItem, LocalBusiness, MedicalBusiness, Organization, Person, Place, PostalAddress, WebPage, WebSite
 - Images: 16, missing alt: 2
 
 ### https://purposehealingcenter.com/medical-detox-programs/
@@ -443,219 +539,150 @@ Only in image alt text (an image badge, not readable text):
 - SEO automation attributes in the HTML: data-metasync-og, data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
 - Tap-to-call links: 4 (4805793319) · phone numbers in text: 4805793319
 - No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
-- Structured data types: BreadcrumbList, ImageObject, ListItem, MedicalBusiness, PostalAddress
+- Structured data types: BlogPosting, BreadcrumbList, ImageObject, ListItem, LocalBusiness, MedicalBusiness, Organization, Person, Place, PostalAddress, WebPage, WebSite
 - Images: 16, missing alt: 2
 
-### https://purposehealingcenter.com/medical-detox/cocaine/
+### https://purposehealingcenter.com/rehab-alumni-program/
 
-- Title (60 chars): Cocaine Detox in Arizona | Purpose Healing | AHCCCS Accepted
-- H1: Our Cocaine Detox in Arizona
-- Meta description: Find proven destinations for cocaine detox in Arizona at Purpose. AHCCCS and most insurances are accepted in-network. Get real support today!
-- Canonical: https://purposehealingcenter.com/medical-detox/cocaine/ · noindex: no
-- Main-content words: 2257
-- "detox": title yes, H1 yes, URL yes, 33× (1.46 per 100 words)
-- "phoenix": title no, H1 no, URL no, 0× (0.0 per 100 words)
-- Service + city phrases: 0 · "near me": 0
-- SEO automation attributes in the HTML: data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
-- Tap-to-call links: 4 (4805793319) · phone numbers in text: 4805793319
-- No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
-- Structured data types: AdministrativeArea, BreadcrumbList, ContactPoint, ImageObject, ListItem, MedicalBusiness, Offer, OfferCatalog, Organization, PostalAddress, Service, WebPage
-- Images: 13, missing alt: 2
-
-### https://purposehealingcenter.com/medical-detox/heroin/
-
-- Title (59 chars): Heroin Detox in Arizona | Purpose Healing | AHCCCS Accepted
-- H1: Medical Heroin Detox in Arizona
-- Meta description: Get support for withdrawal symptoms with our heroin detox in Arizona. Purpose accepts AHCCCS and most insurances. Find info and support today!
-- Canonical: https://purposehealingcenter.com/medical-detox/heroin/ · noindex: no
-- Main-content words: 2167
-- "detox": title yes, H1 yes, URL yes, 40× (1.85 per 100 words)
-- "phoenix": title no, H1 no, URL no, 3× (0.14 per 100 words)
-- Service + city phrases: 1 · "near me": 0
-- SEO automation attributes in the HTML: data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
-- Tap-to-call links: 4 (4805793319) · phone numbers in text: 4805793319
-- No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
-- Structured data types: Audience, BreadcrumbList, ContactPoint, GeoCoordinates, ImageObject, ListItem, MedicalBusiness, Organization, Place, PostalAddress, Service
-- Images: 12, missing alt: 2
-
-### https://purposehealingcenter.com/medical-detox/fentanyl/
-
-- Title (57 chars): Our Fentanyl Detox in Arizona | Purpose | AHCCCS Accepted
-- H1: Fentanyl Detox in Arizona
-- Meta description: Find proven support for fentanyl detox in Arizona at locations across the state. AHCCCS and most insurances accepted in-network. Get help today!
-- Canonical: https://purposehealingcenter.com/medical-detox/fentanyl/ · noindex: no
-- Main-content words: 1614
-- "detox": title yes, H1 yes, URL yes, 20× (1.24 per 100 words)
-- "phoenix": title no, H1 no, URL no, 1× (0.06 per 100 words)
-- Service + city phrases: 1 · "near me": 0
-- **Text hidden from visitors (inline display:none / hidden): 1 blocks, 42 words.** Could be a tab or accordion; if it is a keyword list, it is hidden text. Check by hand:
-  - `<div class="otto-inlinks-module">` 42 words: "Related Pages: Arizona detox services fentanyl in cocaine risk Scottsdale drug detox services fentanyl mixed with xylazine heroin detox program cocaine detox and treatment Phoenix alcohol and drug det…"
-- SEO automation attributes in the HTML: data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
-- Tap-to-call links: 4 (4805793319) · phone numbers in text: 4805793319
-- No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
-- Structured data types: Audience, BreadcrumbList, ImageObject, ListItem, MedicalBusiness, OpeningHoursSpecification, Organization, Place, PostalAddress, Service, ServiceChannel, StructuredValue
-- Images: 12, missing alt: 2
-
-### https://purposehealingcenter.com/detox-arizona/
-
-- Title (56 chars): Our Detox Centers in Arizona | Purpose | AHCCCS Accepted
-- H1: Accredited Detox Centers in Arizona
-- Meta description: Our accredited detox centers in Arizona offer effective support that takes AHCCCS and most insurances. Get proven help covered at Purpose now!
-- Canonical: https://purposehealingcenter.com/detox-arizona/ · noindex: no
-- Main-content words: 1860
-- "detox": title yes, H1 yes, URL yes, 64× (3.44 per 100 words)
-- "phoenix": title no, H1 no, URL no, 1× (0.05 per 100 words)
-- Service + city phrases: 0 · "near me": 0
-- SEO automation attributes in the HTML: data-metasync-otto, data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
-- Tap-to-call links: 6 (4805793319) · phone numbers in text: 4805793319
-- No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
-- Structured data types: BreadcrumbList, ImageObject, ListItem, MedicalBusiness, Organization, Place, PostalAddress, Service
-- Images: 11, missing alt: 2
-
-### https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-and-diarrhea/
-
-- Title (60 chars): Alcohol Withdrawal And Diarrhea | Purpose | Find Support Now
-- H1: Alcohol Withdrawal And Diarrhea
-- Meta description: Struggling with alcohol withdrawal and diarrhea? Get the answers and help at Purpose Healing with our trusted evidence-based treatment programs.
-- Canonical: https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-and-diarrhea/ · noindex: no
-- Main-content words: 1387
-- "detox": title no, H1 no, URL yes, 19× (1.37 per 100 words)
+- Title (60 chars): Our Thriving Rehab Alumni Program | Purpose | Get Help Today
+- H1: Our Thriving Rehab Alumni Program
+- Meta description: Join Purpose Healing's thriving rehab alumni program. Connect with a supportive community committed to ongoing recovery and long-term success!
+- Canonical: https://purposehealingcenter.com/rehab-alumni-program/ · noindex: no
+- Main-content words: 1430
+- "detox": title no, H1 no, URL no, 0× (0.0 per 100 words)
 - "phoenix": title no, H1 no, URL no, 0× (0.0 per 100 words)
 - Service + city phrases: 0 · "near me": 0
 - SEO automation attributes in the HTML: data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
 - Tap-to-call links: 6 (4805793319) · phone numbers in text: 4805793319
 - No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
-- Structured data types: BreadcrumbList, City, ImageObject, ListItem, MedicalBusiness, Offer, OfferCatalog, Organization, PostalAddress, Service
-- Images: 12, missing alt: 2
+- Structured data types: Article, BreadcrumbList, ContactPoint, ImageObject, ListItem, LocalBusiness, MedicalBusiness, Organization, Place, PostalAddress, Service, ServiceChannel, WebPage, WebSite
+- Images: 9, missing alt: 2
 
-### https://purposehealingcenter.com/medical-detox/ketamine/
+### https://purposehealingcenter.com/in-network-rehab/
 
-- Title (50 chars): Ketamine Detox | Purpose Healing | Get Support Now
-- H1: Medically Supervised Ketamine Detox and Addiction Treatment
-- Meta description: Explore our complete guide on ketamine detox at Purpose Healing. Find effective treatments and compassionate support for you or your loved one.
-- Canonical: https://purposehealingcenter.com/medical-detox/ketamine/ · noindex: no
-- Main-content words: 1766
-- "detox": title yes, H1 yes, URL yes, 37× (2.1 per 100 words)
-- "phoenix": title no, H1 no, URL no, 1× (0.06 per 100 words)
-- Service + city phrases: 0 · "near me": 0
-- SEO automation attributes in the HTML: data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
-- Tap-to-call links: 6 (4805793319) · phone numbers in text: 4805793319
-- No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
-- Structured data types: BreadcrumbList, ContactPoint, ImageObject, ListItem, MedicalBusiness, Organization, Place, PostalAddress, Service
-- Images: 11, missing alt: 2
-
-### https://purposehealingcenter.com/medical-detox/alcohol-shakes-tremors/
-
-- Title (59 chars): Addressing Alcohol Shakes and Tremors Safely | Find Support
-- H1: Addressing Alcohol Shakes and Tremors Safely
-- Meta description: Dealing with alcohol shakes and tremors during alcohol withdrawal? Purpose Healing offers trusted evidence-based treatment for alcohol addiction.
-- Canonical: https://purposehealingcenter.com/medical-detox/alcohol-shakes-tremors/ · noindex: no
-- Main-content words: 1848
-- "detox": title no, H1 no, URL yes, 16× (0.87 per 100 words)
-- "phoenix": title no, H1 no, URL no, 0× (0.0 per 100 words)
-- Service + city phrases: 0 · "near me": 0
-- SEO automation attributes in the HTML: data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
-- Tap-to-call links: 7 (4805793319) · phone numbers in text: 4805793319
-- No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
-- Structured data types: BreadcrumbList, ImageObject, ListItem, MedicalBusiness, PostalAddress
-- Images: 13, missing alt: 2
-
-### https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-stomach-pain/
-
-- Title (60 chars): Alcohol Withdrawal Stomach Pain | Purpose | Find Support Now
-- H1: Addressing Alcohol Withdrawal Stomach Pain
-- Meta description: Struggling with alcohol withdrawal stomach pain? Purpose Healing Center offers compassionate medical detox that takes AHCCCS. Get details now!
-- Canonical: https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-stomach-pain/ · noindex: no
-- Main-content words: 1463
-- "detox": title no, H1 no, URL yes, 8× (0.55 per 100 words)
-- "phoenix": title no, H1 no, URL no, 1× (0.07 per 100 words)
+- Title (54 chars): In-Network Rehab Coverage for Many Providers | Purpose
+- H1: Our In-Network Rehab: / Reduce or Eliminate Costs (**2 H1s**)
+- Meta description: Are you looking for an in-network rehab provider to reduce the cost of care? Learn the benefits of getting in-network treatment programs at Purpose!
+- Canonical: https://purposehealingcenter.com/in-network-rehab/ · noindex: no
+- Main-content words: 2265
+- "detox": title no, H1 no, URL no, 0× (0.0 per 100 words)
+- "phoenix": title no, H1 no, URL no, 3× (0.13 per 100 words)
 - Service + city phrases: 0 · "near me": 0
 - SEO automation attributes in the HTML: data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
 - Tap-to-call links: 5 (4805793319) · phone numbers in text: 4805793319
 - No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
-- Structured data types: Article, BreadcrumbList, ImageObject, ListItem, LocalBusiness, MedicalBusiness, Organization, Place, PostalAddress, WebPage, WebSite
+- Structured data types: Article, BreadcrumbList, ImageObject, ListItem, LocalBusiness, MedicalBusiness, Offer, Organization, Person, Place, PostalAddress, PriceSpecification, Service, WebPage, WebSite
 - Images: 12, missing alt: 2
 
-### https://purposehealingcenter.com/medical-detox/ketamine/is-ketamine-addictive/
+### https://purposehealingcenter.com/does-magellan-cover-drug-and-alcohol-rehab/
 
-- Title (58 chars): Is Ketamine Addictive? | Purpose Healing | Get Support Now
-- H1: Is Ketamine Addictive?
-- Meta description: Is ketamine addictive? Learn the facts about ketamine dependence, risks, and treatment options. Get expert insight at Purpose Healing Center now.
-- Canonical: https://purposehealingcenter.com/medical-detox/ketamine/is-ketamine-addictive/ · noindex: no
-- Main-content words: 1776
-- "detox": title no, H1 no, URL yes, 1× (0.06 per 100 words)
-- "phoenix": title no, H1 no, URL no, 0× (0.0 per 100 words)
-- Service + city phrases: 0 · "near me": 0
-- Tap-to-call links: 6 (4805793319) · phone numbers in text: 4805793319
-- No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
-- Structured data types: Article, BreadcrumbList, ImageObject, ListItem, LocalBusiness, Organization, Place, PostalAddress, WebPage, WebSite
-- Images: 12, missing alt: 3
-
-### https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-hypertension/
-
-- Title (60 chars): Alcohol Withdrawal Hypertension | Purpose | Find Support Now
-- H1: Alcohol Withdrawal Hypertension
-- Meta description: Struggling with alcohol withdrawal hypertension? Find safe, compassionate care at Purpose with our trusted, evidence-based treatment programs.
-- Canonical: https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-hypertension/ · noindex: no
-- Main-content words: 1856
-- "detox": title no, H1 no, URL yes, 11× (0.59 per 100 words)
-- "phoenix": title no, H1 no, URL no, 1× (0.05 per 100 words)
-- Service + city phrases: 0 · "near me": 0
-- SEO automation attributes in the HTML: data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
-- Tap-to-call links: 7 (4805793319) · phone numbers in text: 4805793319
-- No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
-- Structured data types: BreadcrumbList, ImageObject, ListItem, MedicalBusiness, Organization, Place, PostalAddress, Service
-- Images: 12, missing alt: 2
-
-### https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-and-high-blood-pressure/
-
-- Title (57 chars): Alcohol Withdrawal And High Blood Pressure | Download Now
-- H1: Alcohol Withdrawal And High Blood Pressure
-- Meta description: Struggling with alcohol withdrawal and high blood pressure? Find help at Purpose Healing with our accredited, evidence-based treatment programs.
-- Canonical: https://purposehealingcenter.com/medical-detox/alcohol-withdrawal-and-high-blood-pressure/ · noindex: no
-- Main-content words: 1915
-- "detox": title no, H1 no, URL yes, 11× (0.57 per 100 words)
-- "phoenix": title no, H1 no, URL no, 1× (0.05 per 100 words)
+- Title (58 chars): Does Magellan Cover Drug and Alcohol Rehab? | Get Help Now
+- H1: Does Magellan Cover Drug and Alcohol Rehab?
+- Meta description: Does Magellan cover drug and alcohol rehab? Learn about insurance coverage for addiction treatment and get proven support options at Purpose!
+- Canonical: https://purposehealingcenter.com/does-magellan-cover-drug-and-alcohol-rehab/ · noindex: no
+- Main-content words: 2276
+- "detox": title no, H1 no, URL no, 5× (0.22 per 100 words)
+- "phoenix": title no, H1 no, URL no, 2× (0.09 per 100 words)
 - Service + city phrases: 0 · "near me": 0
 - SEO automation attributes in the HTML: data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
 - Tap-to-call links: 6 (4805793319) · phone numbers in text: 4805793319
 - No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
-- Structured data types: Article, BreadcrumbList, ContactPoint, ImageObject, ListItem, LocalBusiness, MedicalBusiness, Organization, Place, PostalAddress, Service, WebPage, WebSite
-- Images: 13, missing alt: 2
+- Structured data types: BlogPosting, BreadcrumbList, ContactPoint, ImageObject, ListItem, LocalBusiness, MedicalBusiness, Organization, Person, Place, PostalAddress, Service, ServiceChannel, WebPage, WebSite
+- Images: 16, missing alt: 2
 
-### https://purposehealingcenter.com/medical-detox/alcohol-detox-at-home/
+### https://purposehealingcenter.com/residential-inpatient-rehab-arizona/
 
-- Title (60 chars): Alcohol Detox at Home: Risks and Realities | Get Support Now
-- H1: Alcohol Detox at Home: Risks and Realities
-- Meta description: Learn the risks and realities of alcohol detox at home. Find out how expert care at Purpose offers safety and support. Start on a path to sobriety now!
-- Canonical: https://purposehealingcenter.com/medical-detox/alcohol-detox-at-home/ · noindex: no
-- Main-content words: 2221
-- "detox": title yes, H1 yes, URL yes, 54× (2.43 per 100 words)
-- "phoenix": title no, H1 no, URL no, 1× (0.05 per 100 words)
+- Title (70 chars): Residential Inpatient Rehab in Scottsdale, AZ | Purpose Healing Center
+- H1: Our Residential Inpatient Rehab Arizona Programs
+- Meta description: Accredited residential inpatient drug & alcohol rehab in Arizona. 24/7 clinical care, dual diagnosis treatment & AHCCCS/private insurance accepted. Call 24/7.
+- Canonical: https://purposehealingcenter.com/residential-inpatient-rehab-arizona/ · noindex: no
+- Main-content words: 1304
+- "detox": title no, H1 no, URL no, 1× (0.08 per 100 words)
+- "phoenix": title no, H1 no, URL no, 2× (0.15 per 100 words)
 - Service + city phrases: 0 · "near me": 0
+- **Text hidden from visitors (inline display:none / hidden): 1 blocks, 141 words.** Could be a tab or accordion; if it is a keyword list, it is hidden text. Check by hand:
+  - `<p class="otto-nlp-module">` 141 words: "purpose, aim, function, intent, determine, mission, intend, residential treatment, anxiety, depression, detox, addiction, recovery, medical detox, american addiction centers, insurance coverage, subst…"
+- SEO automation attributes in the HTML: data-metasync-otto, data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
+- Tap-to-call links: 5 (4805793319) · phone numbers in text: 4805793319
+- No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
+- Structured data types: AdministrativeArea, Audience, BreadcrumbList, ContactPoint, ImageObject, ListItem, MedicalBusiness, Offer, OfferCatalog, Organization, PostalAddress, Service, ServiceChannel, Thing, WebPage
+- Images: 21, missing alt: 10
+
+### https://purposehealingcenter.com/intensive-outpatient-program-scottsdale/
+
+- Title (58 chars): Intensive Outpatient Program Scottsdale Services | Purpose
+- H1: Intensive Outpatient Program Scottsdale Services
+- Meta description: Get details on our Intensive Outpatient Program Scottsdale offerings. Our programs accept AHCCCS and most insurances in-network, get support!
+- Canonical: https://purposehealingcenter.com/intensive-outpatient-program-scottsdale/ · noindex: no
+- Main-content words: 1900
+- "detox": title no, H1 no, URL no, 2× (0.11 per 100 words)
+- "phoenix": title no, H1 no, URL no, 2× (0.11 per 100 words)
+- Service + city phrases: 0 · "near me": 0
+- **Repeated text blocks on this page: 1**
+  - 2×: "The good news is that treatment works. And there are many different options, including alternatives to inpatient drug rehab, such as our Int…"
 - SEO automation attributes in the HTML: data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
 - Tap-to-call links: 6 (4805793319) · phone numbers in text: 4805793319
 - No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
-- Structured data types: Answer, Article, BreadcrumbList, FAQPage, ImageObject, ListItem, LocalBusiness, MedicalBusiness, Offer, OfferCatalog, Organization, Person, Place, PostalAddress, Question, Service, WebPage, WebSite
+- Structured data types: Answer, Audience, BlogPosting, BreadcrumbList, ContactPoint, FAQPage, ImageObject, ListItem, LocalBusiness, MedicalBusiness, Offer, Organization, Person, Place, PostalAddress, Question, Service, WebPage, WebSite
+- Images: 15, missing alt: 2
+
+### https://purposehealingcenter.com/alcohol-rehab-arizona/
+
+- Title (64 chars): Alcohol Rehab Arizona | AHCCCS Accepted | Purpose Healing Center
+- H1: Alcohol Rehab Arizona
+- Meta description: Find proven alcohol rehab Arizona services at Purpose Healing. Our alcohol treatment programs take AHCCCS and most insurances. Get support!
+- Canonical: https://purposehealingcenter.com/alcohol-rehab-arizona/ · noindex: no
+- Main-content words: 2439
+- "detox": title no, H1 no, URL no, 19× (0.78 per 100 words)
+- "phoenix": title no, H1 no, URL no, 4× (0.16 per 100 words)
+- Service + city phrases: 0 · "near me": 0
+- SEO automation attributes in the HTML: data-metasync-otto, data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
+- Tap-to-call links: 6 (4805793319) · phone numbers in text: 4805793319
+- No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
+- Structured data types: AdministrativeArea, Answer, Article, BreadcrumbList, ContactPoint, FAQPage, ImageObject, ListItem, LocalBusiness, MedicalBusiness, Offer, Organization, Place, PostalAddress, PriceSpecification, Question, Service, ServiceChannel, WebPage, WebSite
+- Images: 14, missing alt: 2
+
+### https://purposehealingcenter.com/benzo-rehab-arizona/
+
+- Title (55 chars): Our Benzo Rehabs in Arizona | Purpose | AHCCCS Accepted
+- H1: Our Benzo Rehabs in Arizona
+- Meta description: Purpose Healing offers detox and benzo rehabs in Arizona that are JCAHO-accredited and accept most insurances. Get our effective support today.
+- Canonical: https://purposehealingcenter.com/benzo-rehab-arizona/ · noindex: no
+- Main-content words: 2530
+- "detox": title no, H1 no, URL no, 22× (0.87 per 100 words)
+- "phoenix": title no, H1 no, URL no, 6× (0.24 per 100 words)
+- Service + city phrases: 3 · "near me": 0
+- **Text hidden from visitors (inline display:none / hidden): 1 blocks, 17 words.** Could be a tab or accordion; if it is a keyword list, it is hidden text. Check by hand:
+  - `<p class="otto-missing-keywords-module">` 17 words: "benzodiazepines rehabs arizona, benzodiazepines treatment center arizona, benzo rehabs arizona, benzo treatment center arizona, benzo detox phoenix…"
+- SEO automation attributes in the HTML: data-otto, data-otto-pixel (code injected by an SEO tool; see which elements carry them)
+- Tap-to-call links: 4 (4805793319) · phone numbers in text: 4805793319
+- No HTML form fields found (a form may load in an iframe or by script: 3 iframes)
+- Structured data types: Article, BreadcrumbList, ContactPoint, ImageObject, ListItem, LocalBusiness, MedicalBusiness, Offer, OfferCatalog, Organization, Person, Place, PostalAddress, Service, WebPage, WebSite
 - Images: 13, missing alt: 2
 
 ## 6. Duplicates and hidden text across pages
 
-- Pages with text hidden from visitors: 4 of 25
+- Pages with text hidden from visitors: 9 of 25
   - https://purposehealingcenter.com/locations-arizona-phoenix/: 10 words
-  - https://purposehealingcenter.com/medical-detox/: 96 words
   - https://purposehealingcenter.com/: 22 words
+  - https://purposehealingcenter.com/residential-inpatient-rehab-arizona/: 141 words
+  - https://purposehealingcenter.com/intensive-outpatient-program-phoenix-az/: 24 words
+  - https://purposehealingcenter.com/scottsdale-arizona-drug-detox/: 36 words
   - https://purposehealingcenter.com/medical-detox/fentanyl/: 42 words
-- Pages carrying SEO-automation attributes: 24 of 25 (data-metasync-og, data-metasync-otto, data-otto, data-otto-pixel)
-- Titles used on more than one page: 0
-- H1s used on more than one page: 0
-- Meta descriptions used on more than one page: 0
+  - https://purposehealingcenter.com/medical-detox/: 96 words
+  - https://purposehealingcenter.com/residential-inpatient-rehab-arizona/: 141 words
+  - https://purposehealingcenter.com/benzo-rehab-arizona/: 17 words
+- Pages carrying SEO-automation attributes: 25 of 25 (data-metasync-og, data-metasync-otto, data-otto, data-otto-pixel)
+- Titles used on more than one page: 1
+  - "residential inpatient rehab in scottsdale, az | purpose healing center": https://purposehealingcenter.com/residential-inpatient-rehab-arizona/, https://purposehealingcenter.com/residential-inpatient-rehab-arizona/
+- H1s used on more than one page: 1
+  - "our residential inpatient rehab arizona programs": https://purposehealingcenter.com/residential-inpatient-rehab-arizona/, https://purposehealingcenter.com/residential-inpatient-rehab-arizona/
+- Meta descriptions used on more than one page: 1
+  - "accredited residential inpatient drug & alcohol rehab in arizona. 24/7 clinical care, dual": https://purposehealingcenter.com/residential-inpatient-rehab-arizona/, https://purposehealingcenter.com/residential-inpatient-rehab-arizona/
 
 ## 7. Mobile speed (Google PageSpeed Insights)
 
 - https://purposehealingcenter.com/locations-arizona-phoenix/: not measured (HTTP 429 (quota: set PSI_API_KEY))
-- https://purposehealingcenter.com/phoenix-detox/: not measured (HTTP 429 (quota: set PSI_API_KEY))
-- https://purposehealingcenter.com/medical-detox/: not measured (HTTP 429 (quota: set PSI_API_KEY))
 
 ## 8. Not checked by this script: check by hand
 
