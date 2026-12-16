@@ -15,13 +15,19 @@ From the request: domain, service, city. Work out:
 - **Profile**: the `profiles/*.json` that fits the industry. If none fits, copy the closest, adapt its facts, and say so.
 - **Main search**: `<service> <city>` as people type it (e.g. "alcohol detox phoenix" for a detox center whose pages say alcohol detox).
 
-## 2. Check what evidence exists
+## 2. Evidence check: always stop here
 
-Look for, in order: `SERPAPI_KEY` and `GEMINI_API_KEY` in the environment, and `research/<business>/evidence.md`.
+Before collecting or measuring anything, check what evidence exists: `SERPAPI_KEY` and `GEMINI_API_KEY` in the environment, and `research/<business>/evidence.md`. Then reply to the person and **stop until they answer**. This is the workflow's checkpoint: the person decides whether to go on.
 
-- **Keys set:** stages 3–4 collect it.
-- **No keys, evidence file exists:** use it. Say its date; if it's older than 30 days, say the results may have moved.
-- **No keys, no evidence file:** copy `research/_template/` to `research/<business>/`, fill in the searches (stage 3 list), run `tools/serp.py` without a key to print the Google links, and **stop**. Tell the person exactly what to record: each link, the map pack, the AI Overview and its sources, the `site:` result, the AI prompt in each assistant 3 times, the Business Profile, and the 2–3 competitors winning the main search. Carry on when they say it's done.
+The reply has three parts:
+
+1. **Found:** what each source covers, with dates. Keys present (and what they will collect), and what the evidence file holds: which searches, the map pack and the Business Profile's landing page, the AI Overview, which AI assistants and how many runs each, the competitors winning the main search.
+2. **Missing:** against what stages 3–4 and 7 need: each targeted search, the `site:` check, all five assistants (ChatGPT, Gemini, Claude, Perplexity, Google AI Mode) with 3 runs each, the competitors. Flag evidence older than 30 days (results may have moved).
+3. **The choice:** carry on with what's there, with every gap listed in the memo's limitations, or record the missing items first.
+
+If there is no evidence file and no key, first copy `research/_template/` to `research/<business>/`, fill in its searches, and run `tools/serp.py` without a key so the reply can include the exact Google links and the AI prompt to use.
+
+Carry on only when the person answers.
 
 ## 3. Search results
 

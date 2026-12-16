@@ -11,7 +11,7 @@ Scripts measure, skills judge, and a person checks the result before it goes any
 | # | Stage | What happens | Tool | Output |
 |---|---|---|---|---|
 | 1 | Inputs | Domain, service and city from the request; it works out the location, business name and industry profile | `profiles/*.json` | — |
-| 2 | Evidence check | Keys or hand-recorded evidence? If neither, it stops and asks the person to record Google and AI results | `audit-site` skill | `research/<site>/evidence.md` |
+| 2 | Evidence check | **Always stops here:** reports what evidence it found (keys, the hand-recorded file) and what's missing; the person decides to carry on or record more | `audit-site` skill | reply to the person |
 | 3 | Search results | The searches the site itself targets; Google from the city: organic 1–20, map pack, AI Overview and its sources; where the site ranks; who wins | `tools/serp.py` | `serp.md`, `serp.json` |
 | 4 | AI answers | The same question to AI assistants, 3 runs each: named or not, and the sources cited | `tools/ai_answers.py` (Gemini) + by hand (the rest) | `ai_answers.md`, `research/<site>/evidence.md` |
 | 5 | Measure the site | Homepage, the main service pages from the site's own menus, and matching sitemap pages: crawler access, competing pages, the facts a caller needs page by page, hidden and repeated text, forms, structured data, speed | `audit.py` | `report.md`, `data.json` |
@@ -52,7 +52,7 @@ Open the repo in Claude Code and ask for an audit in plain words:
 Audit purposehealingcenter.com for detox in Phoenix, AZ, and push the results to main.
 ```
 
-The workflow works out the rest. If it has no API keys and no evidence recorded for that site, it creates `research/<site>/evidence.md`, prints the Google links and the AI prompt, and **stops to tell you what to record by hand**; then it carries on. With the evidence there (as for Purpose), it runs end to end.
+The workflow works out the rest. Its first reply is always an evidence check: what it found (API keys, evidence recorded by hand in `research/<site>/evidence.md`), what's missing, and the choice to carry on (gaps go into the memo's limitations) or record more first. With no evidence at all, it creates the file and gives you the exact Google links and AI prompt to record. Once you answer, it runs to the memo.
 
 What it runs, if you want to run the tools yourself:
 
