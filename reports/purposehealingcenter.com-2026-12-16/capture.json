@@ -1,0 +1,144 @@
+[
+  {
+    "url": "https://purposehealingcenter.com/",
+    "phone_challenge": false,
+    "phone_status": 200,
+    "phone": {
+      "h1": [
+        "Accredited Alcohol and Drug Rehabs in Arizona"
+      ],
+      "tel": [
+        {
+          "text": "Call Now",
+          "href": "tel:%204805793319",
+          "first_screen": true,
+          "fixed": false,
+          "tap_w": 201,
+          "tap_h": 41
+        },
+        {
+          "text": "480-579-3319",
+          "href": "tel:480-579-3319",
+          "first_screen": false,
+          "fixed": false,
+          "tap_w": 188,
+          "tap_h": 46
+        }
+      ],
+      "forms": [],
+      "iframes": [
+        {
+          "src": "https://www.youtube.com/embed/DDT2rGdaOnE?feature=oembed",
+          "first_screen": false
+        },
+        {
+          "src": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d6650.098938875403!2d-111.893893!3d33.552091!3m2!1i1024!2i768!4f13.1",
+          "first_screen": false
+        },
+        {
+          "src": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3328.2583100331094!2d-112.028388!3d33.46862500000001!3m2!1i1024!2i7",
+          "first_screen": false
+        }
+      ],
+      "fixed_elements": [
+        {
+          "text": "Call Us Now, We Can Help 480-579-3319",
+          "top": 748,
+          "bottom": 844,
+          "left": 0,
+          "right": 390,
+          "z": "1000"
+        }
+      ],
+      "fixed_overlaps": [],
+      "first_screen_text": "A Proven Path To Addiction Recovery Our Admissions Staff Is Available 24/7 Call Now Verify Insurance  Transportation Provided!* Accredited Alcohol and Drug Rehabs in Arizona Imagine A Life With Purpose At Purpose Healing Center, we are dedicated to providing comprehensive care for those seeking help for alcohol and substance use disorders. Call Us Now, We Can Help 480-579-3319"
+    },
+    "desktop_challenge": false,
+    "desktop_status": 200
+  },
+  {
+    "url": "https://purposehealingcenter.com/locations-arizona-phoenix/",
+    "phone_challenge": false,
+    "phone_status": 200,
+    "phone": {
+      "h1": [
+        "Break Free from Addiction With Our\nPhoenix Rehab Center"
+      ],
+      "tel": [
+        {
+          "text": "CALL US: 480-579-3319",
+          "href": "tel:480-579-3319",
+          "first_screen": false,
+          "fixed": false,
+          "tap_w": 249,
+          "tap_h": 57
+        },
+        {
+          "text": "480-579-3319",
+          "href": "tel:480-579-3319",
+          "first_screen": false,
+          "fixed": false,
+          "tap_w": 188,
+          "tap_h": 46
+        }
+      ],
+      "forms": [],
+      "iframes": [
+        {
+          "src": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d6650.098938875403!2d-111.893893!3d33.552091!3m2!1i1024!2i768!4f13.1",
+          "first_screen": false
+        },
+        {
+          "src": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3328.2583100331094!2d-112.028388!3d33.46862500000001!3m2!1i1024!2i7",
+          "first_screen": false
+        }
+      ],
+      "fixed_elements": [
+        {
+          "text": "Call Us Now, We Can Help 480-579-3319",
+          "top": 748,
+          "bottom": 844,
+          "left": 0,
+          "right": 390,
+          "z": "1000"
+        }
+      ],
+      "fixed_overlaps": [],
+      "first_screen_text": "Break Free from Addiction With Our Phoenix Rehab Center Purpose Offers JCAHO-accredited Phoenix alcohol and drug rehab center services Embrace Recovery When You Choose Purpose Healing Overcoming addiction can be one of the biggest challenges you face in your life, but help is available. At Purpose Healing, we understand the struggles and challenges that come with addiction recovery. That is why we offer compassionate support and effective treatment options to help you break free from the cycle of addiction and embrace a healthier, happier life. Call Us Now, We Can Help 480-579-3319"
+    },
+    "desktop_challenge": true,
+    "desktop_status": 200
+  },
+  {
+    "url": "https://purposehealingcenter.com/phoenix-detox/",
+    "phone_challenge": true,
+    "phone_status": 200,
+    "phone": {
+      "h1": [],
+      "tel": [],
+      "forms": [],
+      "iframes": [],
+      "fixed_elements": [],
+      "fixed_overlaps": [],
+      "first_screen_text": "Please wait while your request is being verified..."
+    },
+    "desktop_challenge": true,
+    "desktop_status": 200
+  },
+  {
+    "url": "https://purposehealingcenter.com/medical-detox/",
+    "phone_challenge": true,
+    "phone_status": 200,
+    "phone": {
+      "h1": [],
+      "tel": [],
+      "forms": [],
+      "iframes": [],
+      "fixed_elements": [],
+      "fixed_overlaps": [],
+      "first_screen_text": "Please wait while your request is being verified..."
+    },
+    "desktop_challenge": true,
+    "desktop_status": 200
+  }
+]
