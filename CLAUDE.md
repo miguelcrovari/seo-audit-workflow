@@ -11,8 +11,9 @@ The job: find the **five problems most likely costing a local business calls (an
 
 ## Collection
 
-- Free and public sources only. No paid APIs, no account access (Search Console, analytics, call tracking).
-- Never scrape Google. Rankings, map pack, AI Overviews and AI answers are recorded by hand (`research/_template/evidence.md`, `tools/search_urls.py`).
+- Public information and free tools or free tiers only. No paid tools, no account access (Search Console, analytics, call tracking).
+- Never submit forms, call the business or contact anyone there. Inspect forms; don't fill them in.
+- Never scrape Google. Google results come from SerpApi's free tier (`tools/serp.py`) or are recorded by hand.
 - Never fake a crawler's identity (no GPTBot/ClaudeBot user agents). robots.txt is measurable; firewall behaviour is not.
 - Never work around bot protection. If a site challenges the tools, record it and use manual screenshots.
 - Crawl small and slow: `--max-pages` ≤ 50, `--delay` ≥ 1 s.
@@ -21,7 +22,7 @@ The job: find the **five problems most likely costing a local business calls (an
 
 - "What a good page has" comes from the pages winning the search, audited the same way. Compare features (yes/no, counts), never copy competitors' text.
 
-## Judgment
+## Output
 
-- A person verifies each top-5 candidate before the memo (`verification.md`). Dismissed findings stay listed with the reason.
-- Known false positives are in `checklists/checks.md` → check them on every run.
+- The memo is a draft for a person to check before it goes anywhere. The tools never mark their own findings as checked.
+- Known traps are in `checklists/checks.md` → apply the guards on every run.

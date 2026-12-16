@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """seo-audit-workflow: gather the evidence for a local SEO + conversion audit.
 
-The script measures; a person (with the rank-findings skill) judges.
+The script measures; the audit-site skill and a person judge.
 Everything it writes is labelled as measured by the script, and what it
 cannot see is listed as "check by hand" instead of being guessed.
 
@@ -472,7 +472,7 @@ def write_report(run: dict, out: Path) -> None:
       f"{len(pages)} pages fetched · user agent `{run['user_agent']}`")
     a("")
     a("Everything below was **measured by the script** from the site's public HTML. "
-      "It is evidence, not a diagnosis: rank it with the `rank-findings` skill and verify each point by hand.")
+      "It is evidence, not a diagnosis: the `audit-site` skill turns it into findings, and a person checks them.")
     a("")
 
     a("## 1. Can crawlers get in?")
@@ -630,8 +630,8 @@ def write_report(run: dict, out: Path) -> None:
     a("## 8. Not checked by this script: check by hand")
     a("")
     for item in [
-        "Google rankings, the map pack and AI Overviews / AI Mode for the query (record by hand: scraping Google breaks its terms).",
-        "What ChatGPT, Gemini, Claude and Perplexity answer, and which sources they cite.",
+        "Google rankings, the map pack and AI Overviews: `tools/serp.py` (SerpApi free tier) or by hand; never scrape Google.",
+        "AI answers: `tools/ai_answers.py` for Gemini (free tier); ChatGPT, Perplexity, Claude and AI Mode by hand.",
         "Google Business Profile: name, category, landing URL, reviews, photos, Q&A.",
         "Directory listings AI answers cite (FindTreatment.gov, Psychology Today, state lists).",
         "Whether real AI crawlers get past the firewall / bot protection (needs the firewall logs).",

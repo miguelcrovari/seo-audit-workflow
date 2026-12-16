@@ -2,7 +2,7 @@
 
 Copy this folder to `research/<business>/` and fill it in. Date every capture. Write only what you saw; leave a cell empty rather than guess.
 
-Recorded: <YYYY-MM-DD> · City: <city> · Location set with: `tools/search_urls.py` / VPN / browser location
+Recorded: <YYYY-MM-DD> · City: <city> · Google collected with: `tools/serp.py` (SerpApi) / by hand (links from `tools/serp.py` without a key)
 
 ## 1. Searches
 
@@ -18,7 +18,7 @@ Pick 6–10 searches across three stages. The first ready-to-call search is the 
 
 ## 2. Google, per search
 
-Open the links from `python tools/search_urls.py "<search>" "<City,State,Country>" --site <domain>`.
+Skip this section if `tools/serp.py` ran with a key (its `serp.md` has it). Otherwise open the links it prints without a key.
 
 ### <search>
 
@@ -33,7 +33,7 @@ Open the links from `python tools/search_urls.py "<search>" "<City,State,Country
 
 ## 3. AI answers
 
-Same prompt everywhere, **3 runs each**: answers vary from run to run. Report "named in X of 3".
+Same prompt everywhere, **3 runs each**: answers vary from run to run. Report "named in X of 3". Gemini comes from `tools/ai_answers.py` if it ran with a key.
 
 Prompt: *What are the best <service> in <city>?*
 

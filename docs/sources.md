@@ -15,5 +15,8 @@ Every check in `checklists/checks.md` points here. **Tier 1** = the platform doc
 | S9 | [Baymard Institute: checkout form fields](https://baymard.com/blog/checkout-flow-average-form-fields) | 2 | More form fields lowers usability more than more steps. **E-commerce checkout data, applied to lead forms by analogy** | 2026-12-16, search summary |
 | S10 | [`cro` skill](../.claude/skills/cro/SKILL.md) (coreyhaines31/marketingskills, MIT) | 3 | Phone-first first screen (promise, proof, phone number visible without scrolling); trust near the call to action; friction. Its field-count percentages cite no source | 2026-12-16, read in full |
 | S11 | Google Search, Maps and AI assistants as recorded in `research/<site>/evidence.md` | — | What searchers actually see, for this site, on that date | Per run |
+| S12 | [SerpApi pricing](https://serpapi.com/pricing) and [Google Local API docs](https://serpapi.com/google-local-api) | Vendor | Free plan: 250 searches/month, 50/hour; Google results from a set location | 2026-12-16, search summary of the official pages |
+| S13 | [Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing) | Vendor | Free tier for search grounding. **Figures conflict across Google's pages and depend on the model**: check the current page | 2026-12-16, search summary; conflicting snapshots |
+| S14 | [PageSpeed Insights API: Get started](https://developers.google.com/speed/docs/insights/v5/get-started) | 1 | Free API key; Core Web Vitals from real users (field) and lab | 2026-12-16, search summary of the official page; quota figures not confirmed |
 
 **Not used:** statistics from AI research reports (Gemini Deep Research) that were not traced to a primary source here. They stay out of checks and memos until checked.

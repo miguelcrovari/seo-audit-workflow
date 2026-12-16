@@ -5,60 +5,61 @@ description: Run the full local SEO + conversion audit on one business website, 
 
 # Audit a site
 
-Follow the stages in order. Read `CLAUDE.md` first: its rules apply to every stage. Each stage writes into one run folder, `reports/<domain>-<date>/`.
+Follow the stages in order. Read `CLAUDE.md` first: its rules apply to every stage. Everything goes into one run folder, `reports/<domain>-<date>/`. The stage numbers match the README.
 
-## Inputs
+## 1. Inputs
 
-Ask for, or confirm: the site's domain, the main service, the city (as `City,State,Country`), and the industry profile (`profiles/*.json`; copy `treatment-center.json` for a new industry). Nothing else is needed.
+Confirm: the domain, the main service, the city (as `City,State,Country`), the business name, and the industry profile (`profiles/*.json`; copy `treatment-center.json` for a new industry).
 
-## 1. What the site targets
+## 2. What the site targets
 
-Fetch the homepage and the main service and location pages' titles and H1s (`audit.py` writes them). List the searches **the site itself is going after** (service + city combinations in its titles, H1s, URLs and Business Profile name). Judge the site on those, not on searches you picked for it.
+Run stage 5's `audit.py` first if needed, then read the titles, H1s and URLs of the main pages, and the Business Profile name from stage 3. List the searches **the site itself goes after** (service + city combinations). Pick 4–8 of them across three kinds: ready to call, can I pay or trust it, brand. Judge the site on those, not on searches you picked for it. Write the list at the top of `findings.md`.
 
-## 2. Evidence collected by hand (free, no APIs)
+## 3. Search results
 
-Copy `research/_template/` to `research/<business>/`. The person running the audit fills it in:
+```bash
+python tools/serp.py --out reports/<run> --domain <domain> --location "<City,State,Country>" --search "<search>" ...
+```
 
-- Google, per search: run `python tools/search_urls.py "<search>" "<City,State,Country>" --site <domain>` and record page 1, page 2, the map pack, the AI Overview and the `site:` result.
-- AI answers: the template's prompt in ChatGPT, Gemini, Claude, Perplexity and Google AI Mode, **3 runs each**, with the sources each cites.
-- Business Profile: name, category, rating, reviews, the page it links to, and the same for map-pack #1 and #2.
-- Benchmark list: the 2–3 competitor pages that win the main search.
+With `SERPAPI_KEY` (free tier) it writes `serp.md`. Without it, it prints the Google links; the person records them in `research/<site>/evidence.md` (copy `research/_template/`). Note from the map pack: the business's name, rating and reviews, and its website link (the page Google Maps sends people to). Note the 2–3 competitor pages that win the main search, for stage 7.
 
-Wait for this before ranking. If a step was skipped, say so in the memo's data gaps.
+## 4. AI answers
 
-## 3. Measure the site
+```bash
+python tools/ai_answers.py --out reports/<run> --name "<business>" --domain <domain> --prompt "What are the best <service> in <city>?"
+```
+
+With `GEMINI_API_KEY` (free tier) it writes `ai_answers.md` (3 runs). ChatGPT, Perplexity, Claude and Google AI Mode are asked by hand, 3 runs each, into `evidence.md`. Record "named in X of 3" and every source cited.
+
+## 5. Measure the site
 
 ```bash
 python audit.py https://<domain> --query "<main search>" --service <service> --city <city> \
-  --url <business-profile landing page> --url <main service page> [--url ...]
+  --url <the page Google Maps links to> --url <main service page> [--url ...]
 ```
 
 Read `report.md`. Note bot challenges, sitemap errors and anything "not checked".
 
-## 4. Capture what visitors see
+## 6. Capture what visitors see
 
 ```bash
-node tools/capture.mjs reports/<run> <landing page> <main service page> ...
+node tools/capture.mjs reports/<run> <page Google Maps links to> <main service page> ...
 ```
 
-Open every phone screenshot yourself. The numbers miss things a person sees (a chat bubble over the call bar). If the site's bot protection blocks the browser, record it and use manual full-page screenshots instead. Never work around it.
+Open every phone screenshot. The numbers miss things a screenshot shows (a chat bubble over the call bar). If bot protection blocks the browser, record it and use manual screenshots. Never work around it.
 
-## 5. Benchmark (skyscraper, from data)
+## 7. Benchmark (skyscraper, from data)
 
-Run `audit.py` with `--url` on each competitor page from the benchmark list (one run per competitor domain, `--max-pages 5`). Build a yes/no and counts table: the site vs. each winner, for every check in `checklists/checks.md` that the reports measure (facts in content, license numbers, H1 match, call button on first screen, form fields, structured data types, hidden text). Write it to `reports/<run>/benchmark.md`. A gap counts only if the winners have it and the site doesn't. Never copy competitors' text.
+Run `audit.py` on each competitor page from stage 3 (`--url <page> --max-pages 3`, one run per competitor). Build a yes/no and counts table in `benchmark.md`: the site vs. each winner, for the checks the reports measure (insurance and license facts in content, H1 match, call button on the first phone screen, form fields, structured data types, hidden text). A gap counts only if the winners have it and the site doesn't. Never copy competitors' text. If no competitor pages were recorded, say so in the memo.
 
-## 6. Conversion review
+## 8. Conversion review
 
-Apply the `cro` skill to the landing page and the main service page, using the screenshots and `capture.json`, as a **call** business: the conversion is a phone call (or a form when they're not ready to call). Focus on the first phone screen (promise, proof, call button), trust near the call button, payment clarity, and form friction. Record findings against checks K1–K3 and C1–C3.
+Apply the `cro` skill to the page Google Maps links to and the main service page, using the screenshots and `capture.json`, for a **call** business: the conversion is a phone call (a form only for those not ready to call). Focus on the first phone screen (promise, proof, call button), trust near the call button, payment clarity and form friction. Record against checks K1–K3 and C1–C3.
 
-## 7. Findings
+## 9. Findings
 
-Go through `checklists/checks.md` row by row. For each problem, write one line in `reports/<run>/findings.md`: check ID, stage, what was seen, the evidence (file and field, or screenshot), the label (measured/derived/inferred). Group findings that share one root cause into one problem.
+Go through `checklists/checks.md` row by row. For each problem, one line in `findings.md`: check ID, stage, what was seen, the evidence (file and field, or screenshot), the label. Apply the known-trap guards. Group findings that share a root cause.
 
-## 8. Verify (a person)
+## 10. Rank and write
 
-For the top 7 candidates, write in `reports/<run>/verification.md` how to check each by hand (open the page, the screenshot, the source) and the known false positive to rule out. The person marks each **confirmed**, **adjusted** or **dismissed**, with the reason. Keep dismissed ones listed.
-
-## 9. Memo
-
-Use the `write-memo` skill on the verified findings.
+Use the `write-memo` skill. The memo is a draft: tell the person running the audit which findings rest on a single capture or a single AI run, so they can check them by hand before it goes anywhere.

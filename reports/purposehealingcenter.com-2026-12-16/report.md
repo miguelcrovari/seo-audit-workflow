@@ -2,7 +2,7 @@
 
 Run 2026-12-16T15:45:54 · query **alcohol detox phoenix** · service **detox** · city **phoenix** · 25 pages fetched · user agent `seo-audit-workflow/0.1 (+https://github.com/miguelcrovari/seo-audit-workflow)`
 
-Everything below was **measured by the script** from the site's public HTML. It is evidence, not a diagnosis: rank it with the `rank-findings` skill and verify each point by hand.
+Everything below was **measured by the script** from the site's public HTML. It is evidence, not a diagnosis: the `audit-site` skill turns it into findings, and a person checks them.
 
 ## 1. Can crawlers get in?
 
@@ -659,8 +659,8 @@ Only in image alt text (an image badge, not readable text):
 
 ## 8. Not checked by this script: check by hand
 
-- Google rankings, the map pack and AI Overviews / AI Mode for the query (record by hand: scraping Google breaks its terms).
-- What ChatGPT, Gemini, Claude and Perplexity answer, and which sources they cite.
+- Google rankings, the map pack and AI Overviews: `tools/serp.py` (SerpApi free tier) or by hand; never scrape Google.
+- AI answers: `tools/ai_answers.py` for Gemini (free tier); ChatGPT, Perplexity, Claude and AI Mode by hand.
 - Google Business Profile: name, category, landing URL, reviews, photos, Q&A.
 - Directory listings AI answers cite (FindTreatment.gov, Psychology Today, state lists).
 - Whether real AI crawlers get past the firewall / bot protection (needs the firewall logs).
