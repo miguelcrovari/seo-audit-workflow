@@ -2,11 +2,11 @@
 
 A repeatable workflow, built with **Claude Code**, that finds **the five website problems most likely costing a local business calls**, ranked by that cost (and, for treatment centers, admissions), not by traffic. It uses public information and free tools only, and runs on any site.
 
-**Example run:** Purpose Healing Center, Phoenix: the memo is in [`reports/`](reports/) under `purposehealingcenter.com-<date>/memo.md`.
+**Example run:** [Purpose Healing Center, Phoenix → the memo](reports/purposehealingcenter.com-2026-12-16/memo.md). The Google and AI evidence it used was recorded by hand beforehand: [`research/purpose-healing-center/evidence.md`](research/purpose-healing-center/evidence.md).
 
 ## How it works
 
-Scripts measure, skills judge, and a person checks the result before it goes anywhere. In Claude Code, start with the `audit-site` skill: it runs these stages and writes everything into one run folder, `reports/<domain>-<date>/`.
+Scripts measure, skills judge, and a person checks the result before it goes anywhere. In Claude Code, ask for an audit in plain words; the `audit-site` skill runs these stages and writes everything into one run folder, `reports/<domain>-<date>/`.
 
 | # | Stage | What happens | Tool | Output |
 |---|---|---|---|---|
@@ -101,4 +101,4 @@ node tools/capture.mjs reports/example.com-<date> https://example.com/landing-pa
 | `tools/capture.mjs` | Phone and desktop capture |
 | `profiles/` | Industry facts to look for (`treatment-center.json`) |
 | `research/` | Evidence recorded by hand; `_template/` to start |
-| `reports/` | One folder per run |
+| `reports/` | One folder per run. The pages' saved HTML (`html/`, cited in findings) stays local and isn't committed, since it copies third-party pages; rerun the audit to regenerate it |
