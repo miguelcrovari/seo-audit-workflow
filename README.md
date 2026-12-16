@@ -51,9 +51,24 @@ Output goes to `reports/<domain>-<date>/`: `report.md` to read, `data.json` for 
 | Structured data | JSON-LD types and whether they carry address, phone, rating |
 | Speed | PageSpeed Insights mobile (lab and real-user) |
 
-## What it can't check (by hand)
+## Free sources only: what is done by hand
 
-Rankings, map pack and AI answers (scraping Google breaks its terms) · what ChatGPT, Gemini, Claude and Perplexity say and cite · the Google Business Profile · directories AI answers cite · whether real AI crawlers get past a firewall · content rendered by JavaScript · anything needing access: Search Console, call tracking, GBP calls, form completions.
+This workflow uses **no paid APIs and no account access**. Everything it reads is public. That keeps it free to run on any site, and it means some steps are manual:
+
+| Step | Why it's manual | How |
+|---|---|---|
+| Google rankings, map pack, AI Overviews | Google's terms forbid automated querying. Doing it legally takes a paid SERP API, which this version doesn't use | `python tools/search_urls.py "<search>" "<City,State,Country>" --site <domain>` prints the exact links; record what you see in the template |
+| ChatGPT, Gemini, Claude, Perplexity answers | Scripting them needs API accounts and keys; this version uses none, and the free apps can't be scripted | Ask the same prompt 3 times in each, and record "named in X of 3" and the sources |
+| Google Business Profile | Google's Places API needs a Google Cloud billing account | Read it on Google Maps |
+| Search Console, analytics, call tracking | Need the business's own accounts | Not used. The memo lists what access would confirm |
+
+The template is [`research/_template/evidence.md`](research/_template/evidence.md). A filled example: [`research/purpose-healing-center/evidence.md`](research/purpose-healing-center/evidence.md).
+
+**With a SERP API key, the Google step could be automated.** That's a later stage; nothing here depends on it.
+
+Also not checkable from outside: whether real AI crawlers get past a firewall (robots.txt is checked; firewall behaviour needs the site's logs), and content rendered by JavaScript after page load.
+
+PageSpeed Insights is free but needs a **free** Google API key (`PSI_API_KEY`); without one the shared quota is usually exhausted and the report says so.
 
 ## Lessons from the first run
 
