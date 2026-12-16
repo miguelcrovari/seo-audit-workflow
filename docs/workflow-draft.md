@@ -1,4 +1,4 @@
-# Workflow draft (v0)
+# Workflow design notes (v0 draft; the README is current)
 
 One of three drafts to be merged into the final spec. Status of each stage: **built**, **to build**.
 
@@ -17,11 +17,11 @@ Input a local business's website, its main service and its city. Get back the fi
 | 3 | **Collect results** | search set | for each search: organic top 20, map pack, AI Overview; AI-assistant answers and their sources; the Business Profile | **by hand** (no paid APIs): `tools/search_urls.py` + `research/_template/evidence.md`. A SERP API could automate it later | built (manual) |
 | 4 | **Benchmark (skyscraper)** | top 3 organic + top 3 map-pack competitors | the same audit on their ranking pages; a feature matrix: what winners have that the site lacks | `audit.py` on each competitor | to build (audit built) |
 | 5 | **Site audit** | domain, priority pages | crawler access, competing pages, caller facts per page, hidden/duplicate text, forms, tap-to-call, schema, speed | `audit.py` | built |
-| 6 | **Page capture** | ranking and landing pages | full-page screenshots, mobile and desktop; first-screen text | headless browser (Playwright) | to build |
-| 7 | **Conversion review** | screenshots, first-screen text, forms | path to the call, friction, trust, message match from search to page | `cro` skill (vendored) + a local-services overlay | skill added |
-| 8 | **Diagnose and rank** | everything above | problems grouped by stage **found → chosen → called**; score = impact on calls × confidence ÷ effort | `rank-findings` skill | to build |
-| 9 | **Verify** | ranked problems | for each: how to check it by hand, known false positives | checklist in the skill | to build |
-| 10 | **Memo** | verified top 5 | one page: the 5 problems, evidence, fix, quick wins, what access would confirm | `write-memo` skill | to build |
+| 6 | **Page capture** | ranking and landing pages | full-page screenshots, mobile and desktop; first-screen text | `tools/capture.mjs` (Playwright) | built |
+| 7 | **Conversion review** | screenshots, first-screen text, forms | path to the call, friction, trust, message match from search to page | `cro` skill (vendored), applied as a call path by `audit-site` | built |
+| 8 | **Diagnose and rank** | everything above | problems grouped by stage **found → chosen → called**; rank = impact on calls × confidence (effort shown, not ranked on) | `write-memo` skill (ranking folded in) | built |
+| 9 | **Verify** | ranked problems | for each: how to check it by hand, known false positives | `audit-site` skill + `checklists/checks.md` false positives | built |
+| 10 | **Memo** | verified top 5 | one page: the 5 problems, evidence, fix, quick wins, what access would confirm | `write-memo` skill | built |
 
 ## Rules the workflow follows
 

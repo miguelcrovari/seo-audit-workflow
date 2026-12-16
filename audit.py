@@ -48,7 +48,7 @@ AI_AGENTS = {
 
 CHALLENGE_MARKERS = [
     "challenge-platform", "cf-chl", "just a moment...", "one moment, please",
-    "sgcaptcha", "attention required", "checking your browser",
+    "sgcaptcha", "attention required", "checking your browser", "request is being verified",
 ]
 
 STRIP_TAGS = ["script", "style", "noscript", "template", "svg", "iframe", "header", "footer", "nav", "form"]
