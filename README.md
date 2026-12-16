@@ -10,11 +10,11 @@ Scripts measure, skills judge, and a person checks the result before it goes any
 
 | # | Stage | What happens | Tool | Output |
 |---|---|---|---|---|
-| 1 | Inputs | Domain, main service, city, industry profile | `profiles/*.json` | — |
-| 2 | What the site targets | Its own titles, H1s and Business Profile name; it's judged on the searches **it** goes after | `audit.py` | top of `findings.md` |
-| 3 | Search results | Google from the city: organic 1–20, map pack, AI Overview and its sources; where the site ranks | `tools/serp.py` | `serp.md`, `serp.json` |
+| 1 | Inputs | Domain, service and city from the request; it works out the location, business name and industry profile | `profiles/*.json` | — |
+| 2 | Evidence check | Keys or hand-recorded evidence? If neither, it stops and asks the person to record Google and AI results | `audit-site` skill | `research/<site>/evidence.md` |
+| 3 | Search results | The searches the site itself targets; Google from the city: organic 1–20, map pack, AI Overview and its sources; where the site ranks; who wins | `tools/serp.py` | `serp.md`, `serp.json` |
 | 4 | AI answers | The same question to AI assistants, 3 runs each: named or not, and the sources cited | `tools/ai_answers.py` (Gemini) + by hand (the rest) | `ai_answers.md`, `research/<site>/evidence.md` |
-| 5 | Measure the site | Crawler access, competing pages, the facts a caller needs page by page, hidden and repeated text, forms, structured data, speed | `audit.py` | `report.md`, `data.json` |
+| 5 | Measure the site | Homepage, the main service pages from the site's own menus, and matching sitemap pages: crawler access, competing pages, the facts a caller needs page by page, hidden and repeated text, forms, structured data, speed | `audit.py` | `report.md`, `data.json` |
 | 6 | Capture what visitors see | Phone and desktop screenshots; call buttons, fixed bars and what covers them; forms as rendered | `tools/capture.mjs` | `screenshots/`, `capture.json` |
 | 7 | Benchmark (skyscraper) | The same audit on the pages winning the search; yes/no and counts, never copied text | `audit.py` on competitors | `benchmark.md` |
 | 8 | Conversion review | The page as a path to a call: first phone screen, trust, payment clarity, form friction | `cro` skill | in `findings.md` |
@@ -45,6 +45,16 @@ Not available from outside, so the memo says what it would add: Search Console, 
 - **AI research isn't trusted on its own.** Claims from AI research reports stay out of the checks until traced to a primary source.
 
 ## Run it
+
+Open the repo in Claude Code and ask for an audit in plain words:
+
+```
+Audit purposehealingcenter.com for detox in Phoenix, AZ, and push the results to main.
+```
+
+The workflow works out the rest. If it has no API keys and no evidence recorded for that site, it creates `research/<site>/evidence.md`, prints the Google links and the AI prompt, and **stops to tell you what to record by hand**; then it carries on. With the evidence there (as for Purpose), it runs end to end.
+
+What it runs, if you want to run the tools yourself:
 
 ```bash
 pip install -r requirements.txt

@@ -33,6 +33,17 @@ Prompt: *What are the best alcohol detox centers in Phoenix?*
 | AZ license numbers | No | No | Yes |
 | Google reviews on page | No | No | Yes |
 
+## Benchmark: who wins the main search
+
+From the same page-1 and page-2 captures. Page URLs to be found on each business's own site.
+
+| Competitor | Where it wins | Notes |
+|---|---|---|
+| Calvary Healing Center | Map pack **#2**, 344 reviews; organic #11 (its homepage) | Its site served a bot-check page to scripts (2026-12-16) |
+| Desert Mountain Health | Organic, page 1, with a dedicated detox page | Position not recorded |
+| Desert Cove | Organic, page 1, with a dedicated detox page | Position not recorded |
+| The Phoenix Center | Organic, page 1, with a dedicated detox page | Position not recorded |
+
 ## Still to record
 
 - Perplexity, same prompt

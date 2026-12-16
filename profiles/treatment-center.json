@@ -1,14 +1,108 @@
 {
   "name": "Addiction treatment center (US)",
-  "notes": "Facts a patient or family needs before they call, and that AI answers quote. Each category is searched as whole words, case-insensitive, in the page's visible text and, separately, in image alt text.",
+  "notes": "Facts a patient or family needs before they call, and that AI answers quote. Each category is searched as whole words, case-insensitive, in the page's visible text and, separately, in image alt text. service_page_terms: words in a URL that mark a main service or location page in the site's menus.",
   "facts": {
-    "public_insurance": ["AHCCCS", "Medicaid", "Medicare", "TRICARE", "TriWest"],
-    "private_insurance": ["Aetna", "Cigna", "UnitedHealthcare", "United Healthcare", "Blue Cross", "BCBS", "Anthem", "Humana", "Ambetter", "Molina", "GEHA", "Optum", "Magellan"],
-    "accreditation": ["Joint Commission", "JCAHO", "CARF", "LegitScript", "NAATP"],
-    "state_license": ["Department of Health Services", "license no", "license number", "licensed by"],
-    "levels_of_care": ["detox", "detoxification", "residential", "inpatient", "partial hospitalization", "PHP", "intensive outpatient", "IOP", "outpatient", "medication-assisted", "MAT"],
-    "admissions": ["24/7", "same-day", "same day", "verify insurance", "free assessment", "transportation"]
+    "public_insurance": [
+      "AHCCCS",
+      "Medicaid",
+      "Medicare",
+      "TRICARE",
+      "TriWest"
+    ],
+    "private_insurance": [
+      "Aetna",
+      "Cigna",
+      "UnitedHealthcare",
+      "United Healthcare",
+      "Blue Cross",
+      "BCBS",
+      "Anthem",
+      "Humana",
+      "Ambetter",
+      "Molina",
+      "GEHA",
+      "Optum",
+      "Magellan"
+    ],
+    "accreditation": [
+      "Joint Commission",
+      "JCAHO",
+      "CARF",
+      "LegitScript",
+      "NAATP"
+    ],
+    "state_license": [
+      "Department of Health Services",
+      "license no",
+      "license number",
+      "licensed by"
+    ],
+    "levels_of_care": [
+      "detox",
+      "detoxification",
+      "residential",
+      "inpatient",
+      "partial hospitalization",
+      "PHP",
+      "intensive outpatient",
+      "IOP",
+      "outpatient",
+      "medication-assisted",
+      "MAT"
+    ],
+    "admissions": [
+      "24/7",
+      "same-day",
+      "same day",
+      "verify insurance",
+      "free assessment",
+      "transportation"
+    ]
   },
-  "sensitive_form_fields": ["birth", "dob", "member id", "member_id", "memberid", "policy", "ssn", "social security", "subscriber"],
-  "stopwords": ["near", "me", "best", "in", "the", "for", "and", "a", "of", "top", "center", "centers"]
+  "sensitive_form_fields": [
+    "birth",
+    "dob",
+    "member id",
+    "member_id",
+    "memberid",
+    "policy",
+    "ssn",
+    "social security",
+    "subscriber"
+  ],
+  "stopwords": [
+    "near",
+    "me",
+    "best",
+    "in",
+    "the",
+    "for",
+    "and",
+    "a",
+    "of",
+    "top",
+    "center",
+    "centers"
+  ],
+  "service_page_terms": [
+    "detox",
+    "rehab",
+    "residential",
+    "inpatient",
+    "outpatient",
+    "php",
+    "iop",
+    "mat",
+    "partial",
+    "hospitalization",
+    "intensive",
+    "dual",
+    "diagnosis",
+    "treatment",
+    "program",
+    "programs",
+    "recovery",
+    "locations",
+    "location"
+  ]
 }

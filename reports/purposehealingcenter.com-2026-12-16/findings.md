@@ -2,7 +2,7 @@
 
 Stage 9 of `audit-site`. One line per problem; check IDs from `checklists/checks.md`. Evidence files are in this folder unless noted. Labels: **M** measured · **D** derived · **I** inferred.
 
-## What the site targets (stage 2)
+## What the site targets (stage 3)
 
 From its own titles, H1s, URLs and Business Profile name *(M, `report.md` §3, `evidence.md`)*: **detox in Phoenix** (`/phoenix-detox/`, `/north-phoenix-detox/`, `/downtown-phoenix-detox/`; the profile is named "Purpose Healing Center Drug and Alcohol Detox - Phoenix") and **rehab in Phoenix / Arizona** (`/locations-arizona-phoenix/`, `/alcohol-rehab-arizona/`, homepage H1). Main search for this run: *alcohol detox phoenix*.
 

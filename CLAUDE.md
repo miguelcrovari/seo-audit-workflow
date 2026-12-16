@@ -1,6 +1,6 @@
 # seo-audit-workflow: rules for every run
 
-The job: find the **five problems most likely costing a local business calls (and, for treatment centers, admissions)**, ranked by that cost, not by traffic. Start with the `audit-site` skill.
+The job: find the **five problems most likely costing a local business calls (and, for treatment centers, admissions)**, ranked by that cost, not by traffic. Any request to audit a site (e.g. "Audit example.com for detox in Phoenix, AZ") runs the workflow in the `audit-site` skill.
 
 ## Evidence
 

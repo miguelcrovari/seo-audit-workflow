@@ -158,6 +158,38 @@ def slug_tokens(url: str) -> list[str]:
     return [t for t in re.split(r"[/\-_]+", path) if t]
 
 
+def menu_service_pages(html: str, root: str, root_host: str, profile: dict, query: dict) -> list[dict]:
+    """The main service pages, as the site itself lists them in its header and menus."""
+    if not html or is_challenge(html):
+        return []
+    soup = BeautifulSoup(html, "html.parser")
+    terms = {t.lower() for t in profile.get("service_page_terms", [])} | {query["service"], query["city"]}
+    # Header, footer and mega-menu containers (the same list the content reader strips out)
+    menus = soup.select(", ".join(["nav", "header", "footer"] + STRIP_SELECTORS))
+    out, seen = [], set()
+    for m in menus:
+        for a in m.find_all("a", href=True):
+            url = urljoin(root, re.sub(r"\s+", "", a["href"])).split("#")[0].split("?")[0]
+            if urlparse(url).netloc.replace("www.", "") != root_host or url.rstrip("/") == root.rstrip("/"):
+                continue
+            url = url.rstrip("/") + "/"
+            if url in seen or not (terms & set(slug_tokens(url))):
+                continue
+            seen.add(url)
+            out.append({"url": url, "label": a.get_text(" ", strip=True)[:60]})
+    # Menu sections with 5+ sub-pages (insurers, cities) are template families, counted in the
+    # report's site-shape section; keep their parent page, not every child.
+    parent = lambda u: "/".join(urlparse(u).path.strip("/").split("/")[:-1])  # noqa: E731
+    sizes = Counter(parent(o["url"]) for o in out if parent(o["url"]))
+    out = [o for o in out if not parent(o["url"]) or sizes[parent(o["url"])] < 5]
+    # Pages naming the searched service or city first
+    focus = {query["service"], query["city"]}
+    out.sort(key=lambda o: -len(focus & set(slug_tokens(o["url"]))))
+    for o in out:
+        o["matches_search"] = bool(focus & set(slug_tokens(o["url"])))
+    return out
+
+
 def templated_families(urls: list[str], min_size: int = 5) -> list[dict]:
     """URL groups that share one slug pattern with one varying word,
     e.g. /drug-rehab-mesa/, /drug-rehab-tempe/ ... (often location doorway pages)."""
@@ -492,8 +524,12 @@ def write_report(run: dict, out: Path) -> None:
     a("")
 
     sm = run["sitemap"]
-    a("## 2. Site size and templated pages")
+    a("## 2. Site size, main service pages and templated pages")
     a("")
+    mp = run.get("menu_service_pages", [])
+    a(f"- Main service pages in the site's own menus: **{len(mp)}** (audited first, after the homepage)")
+    for m in mp[:20]:
+        a(f"  - {m['label'] or '-'}: {m['url']}")
     a(f"- Sitemap URLs found: **{len(sm['urls'])}** (from {len(sm['sitemaps_read'])} sitemap files).")
     for e in sm["errors"]:
         a(f"- Sitemap not read: {e}")
@@ -675,11 +711,16 @@ def main() -> int:
     sm = collect_sitemap(f, root, robots.get("sitemaps", []))
     sm_urls = list(sm["urls"])
 
-    # Pick pages: priority URLs, homepage, then sitemap URLs whose slug mentions the service or city.
+    # Pick pages: priority URLs, homepage, the main service pages in the site's own menu,
+    # then sitemap URLs whose slug mentions the service or city.
+    menu_pages = menu_service_pages(home_res["text"], root, host, profile, query)
     stoks = {query["service"], query["city"]}
     ranked = sorted(sm_urls, key=lambda u: -len(stoks & set(slug_tokens(u))))
     picked = []
-    for u in args.url + [root] + [u for u in ranked if stoks & set(slug_tokens(u))]:
+    menu_hits = [m["url"] for m in menu_pages if m["matches_search"]]
+    menu_rest = [m["url"] for m in menu_pages if not m["matches_search"]]
+    sitemap_hits = [u for u in ranked if stoks & set(slug_tokens(u))]
+    for u in args.url + [root] + menu_hits + sitemap_hits[:10] + menu_rest + sitemap_hits[10:]:
         u = u if u.endswith("/") or "." in urlparse(u).path.split("/")[-1] else u + "/"
         if u not in picked and (rp is None or rp.can_fetch(args.user_agent, u)):
             picked.append(u)
@@ -712,7 +753,8 @@ def main() -> int:
         "site": root, "run_at": dt.datetime.now().isoformat(timespec="seconds"), "user_agent": args.user_agent,
         "query": query, "homepage": {"status": home_res["status"], "challenge": is_challenge(home_res["text"])},
         "robots": robots, "sitemap": {"sitemaps_read": sm["sitemaps_read"], "errors": sm["errors"], "urls": sm["urls"]},
-        "templated_families": templated_families(sm_urls), "pages": pages, "cross": cross, "pagespeed": ps,
+        "templated_families": templated_families(sm_urls), "menu_service_pages": menu_pages,
+        "pages": pages, "cross": cross, "pagespeed": ps,
     }
     for p in run["pages"]:
         p.pop("_blocks", None)
