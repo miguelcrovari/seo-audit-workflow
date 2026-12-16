@@ -5,7 +5,9 @@ description: The SEO audit workflow. Use for any request to audit a website, e.g
 
 # The SEO audit workflow
 
-A request names a site, a service and a city ("Audit example.com for detox in Phoenix, AZ"). Work out everything else. Read `CLAUDE.md` first: its rules apply to every stage. Stage numbers match the README. Everything goes in one run folder, `reports/<domain>-<date>/`; if it already exists, regenerate every file in it.
+A request names a site, a service and a city ("Audit example.com for detox in Phoenix, AZ"). Work out everything else. Read `CLAUDE.md` first: its rules apply to every stage. Stage numbers match the README. Everything goes in one run folder, `reports/<domain>-<date>/`.
+
+**Each run is independent.** If an earlier run exists (in `reports/` or in git history), don't open its findings, memo or benchmark until this run's memo is written. Regenerate every file; compare with the earlier run only in the closing summary.
 
 ## 1. Inputs
 

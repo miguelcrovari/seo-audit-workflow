@@ -2,7 +2,7 @@
 
 A repeatable workflow, built with **Claude Code**, that finds **the five website problems most likely costing a local business calls**, ranked by that cost (and, for treatment centers, admissions), not by traffic. It uses public information and free tools only, and runs on any site.
 
-**Example run:** [Purpose Healing Center, Phoenix → the five problems](reports/purposehealingcenter.com-2026-12-16/memo.md)
+**Example run:** Purpose Healing Center, Phoenix: the memo is in [`reports/`](reports/) under `purposehealingcenter.com-<date>/memo.md`.
 
 ## How it works
 

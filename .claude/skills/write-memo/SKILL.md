@@ -1,6 +1,6 @@
 ---
 name: write-memo
-description: Rank audit findings by how much they likely cost the business in calls (and admissions), and write the one-page memo with the top five. Use after audit-site's findings stage.
+description: Rank audit findings by how much they likely cost the business in calls (and admissions), and write the one-page memo with the top five. Use after the audit workflow's findings stage.
 ---
 
 # Rank and write the memo
@@ -15,20 +15,27 @@ Score each problem on two scales and multiply:
 | 2 | Hits one stage for some searches or some pages | Measured once; or the problem is measured and its effect inferred |
 | 1 | Small or indirect | Inferred |
 
-**Rank = impact × confidence.** Ties: the earlier stage wins (found → chosen → called), because a searcher who never finds the site can't be won later.
-
-Effort (hours, days, weeks) is shown, not ranked on: the brief is cost, not ease. High-rank, low-effort items are quick wins.
+**Rank = impact × confidence.** Ties: the earlier stage wins (found → chosen → called): a searcher who never finds the site can't be won later. Effort is shown, not ranked on.
 
 ## Rules for the top 5
 
 - Five **different** root causes. Merge findings that share one.
-- **At least one about AI answers** (ChatGPT, Google AI Overviews / AI Mode, Perplexity). If none ranks into the top 5 on score, take the highest-scoring AI problem as #5 and say so.
-- Never state a number of lost calls without data to derive it from. Say "likely" and explain the path: which searchers, at which step.
+- **At least one about AI answers** (ChatGPT, Google AI Overviews / AI Mode, Perplexity). If none scores into the five, the best AI problem takes #5.
+- No number of lost calls without data to derive it. Say "likely" and name the path: which searchers, at which step.
 
-## Memo format (`reports/<run>/memo.md`, one page)
+## Writing
 
-1. **Summary.** One paragraph: the business, the searches it targets, the date, how the data was collected.
-2. **The five.** A table: rank, problem, stage, why it costs calls and admissions, evidence (check ID + file), label, fix, effort.
-3. **Quick wins.** From the five.
-4. **With Search Console and call tracking access.** What to check first and the analysis it would add: which queries and pages bring the calls, whether the problems above show in clicks and calls, calls by landing page and from the Business Profile, and the firewall logs for AI crawlers.
-5. **Limitations.** What this outside-in run couldn't see or measure, and which findings rest on a single capture or a single AI run.
+**One page.** If it runs over, cut words, not problems.
+
+- Short sentences. One idea per cell. No stacked hedges.
+- Lead each problem with what is wrong, in plain words; evidence goes in its own column.
+- Labels after the claim they qualify: *(M)* measured, *(D)* derived, *(I)* inferred. Label every claim in the problem and "why" cells; nothing else.
+- Name files and check IDs; don't restate what they say.
+- No internal process notes (scoring rules, how the run went). Those belong in the run summary, not the memo.
+
+## Format (`reports/<run>/memo.md`)
+
+1. **Title and one-line summary** (max 2 sentences): the business, what it targets, the headline gap.
+2. **The five** (table): # · Problem · Stage · Why it costs calls · Evidence (check ID + file) · Fix · Effort · Quick win (✓ or blank).
+3. **With Search Console and call tracking access** (max 4 bullets): what to check first, and what it would add (calls lost per problem instead of "likely"; before/after reads).
+4. **Limitations** (max 3 bullets, one line each): what the run couldn't see, and which findings rest on a single capture or AI run.
